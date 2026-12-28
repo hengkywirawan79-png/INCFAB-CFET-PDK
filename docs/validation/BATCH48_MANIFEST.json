@@ -1,0 +1,21 @@
+{
+  "batch":48,
+  "name":"CFET Standard-Cell Physical Layout Generator",
+  "status":"template_generator_authored_tests_not_run",
+  "outputs":[
+    "tools/layout/generate_cell_layout.py",
+    "tools/layout/export_gds_klayout.py",
+    "pdk/layout/cell_layout_templates.json",
+    "tests/unit/test_batch48_layout_generator.py",
+    "docs/validation/BATCH48_PHYSICAL_LAYOUT_GENERATOR.md"
+  ],
+  "not_claimed":[
+    "transistor-level CFET layout correctness",
+    "DRC or LVS clean",
+    "routable cells",
+    "parasitic extraction",
+    "mask-ready GDS",
+    "foundry process compatibility",
+    "silicon validation"
+  ]
+}
