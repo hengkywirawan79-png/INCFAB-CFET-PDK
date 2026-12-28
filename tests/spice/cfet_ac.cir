@@ -1,0 +1,15 @@
+* Small-signal AC template; behavioral surrogate only.
+.include "../../models/spice/incfab_cfet_subckt.spice"
+VDD dn 0 0.5
+VGN gn 0 DC 0.7 AC 1
+VSSN sn 0 0
+VSSP sp 0 0
+VGP gp 0 0
+VBP bn 0 0
+VBN bp 0 0
+XU dn sn gn bn 0 sp gp bp INCFAB_CFET_RESEARCH
+.control
+ac dec 20 1 1e9
+wrdata cfet_ac.dat frequency v(gn) i(VGN)
+.endc
+.end
