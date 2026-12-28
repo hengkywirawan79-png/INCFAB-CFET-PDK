@@ -1,0 +1,55 @@
+// INCFAB CFET compact-model research candidate.
+// Eight terminals: DN SN GN BN DP SP GP BP.
+// Dual-channel behavioral formulation; not calibrated or simulator-qualified.
+include "constants.vams"
+include "disciplines.vams"
+
+module incfab_cfet_compact(DN,SN,GN,BN,DP,SP,GP,BP);
+  inout DN,SN,GN,BN,DP,SP,GP,BP;
+  electrical DN,SN,GN,BN,DP,SP,GP,BP;
+
+  parameter real VTHN=0.30;
+  parameter real VTHP=0.30;
+  parameter real BETAN=1.0e-3;
+  parameter real BETAP=1.0e-3;
+  parameter real NVTN=0.08;
+  parameter real NVTP=0.08;
+  parameter real LAMBDAN=0.02;
+  parameter real LAMBDAP=0.02;
+  parameter real CGN=1.0e-15;
+  parameter real CGP=1.0e-15;
+  parameter real CINTER=0.0;
+  parameter real RDN=0.0;
+  parameter real RSPN=0.0;
+  parameter real RDP=0.0;
+  parameter real RSPP=0.0;
+
+  real vgsn, vgdn, vsgp, vdgp;
+  real fn_s, fn_d, fp_s, fp_d;
+  real idn, idp;
+
+  analog begin
+    vgsn = V(GN,SN);
+    vgdn = V(GN,DN);
+    vsgp = V(SP,GP);
+    vdgp = V(DP,GP);
+
+    fn_s = ln(1.0+limexp((vgsn-VTHN)/NVTN));
+    fn_d = ln(1.0+limexp((vgdn-VTHN)/NVTN));
+    fp_s = ln(1.0+limexp((vsgp-VTHP)/NVTP));
+    fp_d = ln(1.0+limexp((vdgp-VTHP)/NVTP));
+
+    idn = 0.5*BETAN*NVTN*NVTN*(fn_s*fn_s-fn_d*fn_d)
+          *(1.0+LAMBDAN*abs(V(DN,SN)));
+    idp = -0.5*BETAP*NVTP*NVTP*(fp_s*fp_s-fp_d*fp_d)
+          *(1.0+LAMBDAP*abs(V(SP,DP)));
+
+    // Series resistance is exposed as parameters for extraction workflows.
+    // This first candidate does not yet solve internal-node voltage drops.
+    I(DN,SN) <+ idn;
+    I(DP,SP) <+ idp;
+
+    I(GN,BN) <+ ddt(CGN*V(GN,BN)+CINTER*V(GN,GP));
+    I(GP,BP) <+ ddt(CGP*V(GP,BP)+CINTER*V(GP,GN));
+  end
+endmodule
