@@ -1,0 +1,92 @@
+{
+  "catalog_id": "INCFAB_PROCESS_VARIATION_R01",
+  "status": "illustrative_inputs_not_measured_process_data",
+  "units": "nm_unless_noted",
+  "parameters": [
+    {
+      "id": "sheet_thickness_n",
+      "unit": "nm",
+      "distribution": "normal_truncated_positive",
+      "nominal": 6,
+      "sigma": 0.25,
+      "lower": 0.1,
+      "group": "N_tier"
+    },
+    {
+      "id": "sheet_thickness_p",
+      "unit": "nm",
+      "distribution": "normal_truncated_positive",
+      "nominal": 6,
+      "sigma": 0.25,
+      "lower": 0.1,
+      "group": "P_tier"
+    },
+    {
+      "id": "gate_length",
+      "unit": "nm",
+      "distribution": "normal",
+      "nominal": 18,
+      "sigma": 0.6,
+      "group": "shared"
+    },
+    {
+      "id": "inner_spacer",
+      "unit": "nm",
+      "distribution": "normal_truncated_positive",
+      "nominal": 5,
+      "sigma": 0.35,
+      "lower": 0.1,
+      "group": "shared"
+    },
+    {
+      "id": "intertier_dielectric",
+      "unit": "nm",
+      "distribution": "normal_truncated_positive",
+      "nominal": 8,
+      "sigma": 0.5,
+      "lower": 0.1,
+      "group": "shared"
+    },
+    {
+      "id": "contact_resistance",
+      "unit": "ohm",
+      "distribution": "lognormal",
+      "nominal": 100,
+      "geometric_sigma": 0.15,
+      "group": "contact"
+    },
+    {
+      "id": "threshold_n",
+      "unit": "V",
+      "distribution": "normal",
+      "nominal": 0.3,
+      "sigma": 0.015,
+      "group": "N_tier"
+    },
+    {
+      "id": "threshold_p",
+      "unit": "V",
+      "distribution": "normal",
+      "nominal": -0.3,
+      "sigma": 0.015,
+      "group": "P_tier"
+    },
+    {
+      "id": "overlay_x",
+      "unit": "nm",
+      "distribution": "normal",
+      "nominal": 0,
+      "sigma": 1,
+      "group": "alignment"
+    },
+    {
+      "id": "overlay_y",
+      "unit": "nm",
+      "distribution": "normal",
+      "nominal": 0,
+      "sigma": 1,
+      "group": "alignment"
+    }
+  ],
+  "warning": "Nominals and sigmas are synthetic examples for software development. They are not INCFAB process targets, measured distributions or foundry capability."
+}
