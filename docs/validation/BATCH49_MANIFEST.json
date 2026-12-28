@@ -1,0 +1,21 @@
+{
+  "batch":49,
+  "name":"INCFAB Research DRC and LVS Framework",
+  "status":"prototype_and_fixtures_authored_tests_not_run",
+  "outputs":[
+    "tools/verification/run_drc.py",
+    "tools/verification/run_lvs.py",
+    "pdk/verification/research_drc_rules.json",
+    "tests/fixtures/batch49_layout.json",
+    "tests/fixtures/batch49_schematic.json",
+    "tests/unit/test_batch49_verification.py",
+    "docs/validation/BATCH49_DRC_LVS_FRAMEWORK.md"
+  ],
+  "not_claimed":[
+    "foundry DRC compliance",
+    "geometric LVS",
+    "device extraction",
+    "mask-ready layout",
+    "silicon validation"
+  ]
+}
