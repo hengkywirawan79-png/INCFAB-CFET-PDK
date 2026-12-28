@@ -1,0 +1,61 @@
+{
+  "schema": "incfab.scl.cell_architecture.v1",
+  "cell_id": "INV_X4",
+  "status": "conceptual_transistor_topology_not_electrically_characterized",
+  "device_architecture": "stacked_complementary_n_p_research_device",
+  "pins": {
+    "inputs": [
+      "A"
+    ],
+    "outputs": [
+      "Y"
+    ],
+    "power": [
+      "VDD",
+      "VSS"
+    ]
+  },
+  "logic_function": "Y = !A",
+  "topology": "complementary_pullup_pulldown",
+  "devices": [
+    {
+      "instance": "MN0",
+      "tier": "N",
+      "gate": "A",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    },
+    {
+      "instance": "MP0",
+      "tier": "P",
+      "gate": "A",
+      "drain": "Y",
+      "source": "VDD",
+      "body": "B_P"
+    }
+  ],
+  "drive_target": "relative_drive_target_X4",
+  "assumptions": [
+    "N and P gate control for each logical input must be routed to the appropriate tier gate terminals.",
+    "Series/parallel connectivity is a logical transistor-network description; exact physical contacts and internal node routing are not defined.",
+    "Device sizing is deferred to characterization and technology calibration."
+  ],
+  "required_validation": [
+    "truth_table",
+    "DC_transfer",
+    "rise_fall_delay",
+    "input_capacitance",
+    "leakage",
+    "short_circuit_current",
+    "layout_pin_access",
+    "DRC",
+    "LVS"
+  ],
+  "qualification": {
+    "functional": "logic_expression_declared_not_simulated",
+    "electrical": "not_characterized",
+    "physical": "not_generated",
+    "silicon": "not_validated"
+  }
+}
