@@ -1,0 +1,15 @@
+{
+  "schema": "incfab.scl.cell_architecture.v1",
+  "cell_id": "NOR2_X1_BATCH42",
+  "status": "research_testbench_topology",
+  "logic_function": "Y = NOT(A OR B)",
+  "model": "INCFAB_CFET_RESEARCH",
+  "subcircuit_pin_order": ["DN","SN","GN","BN","DP","SP","GP","BP"],
+  "instances": {
+    "X1": {"DN":"Y","SN":"VSS","GN":"A","BN":"VSS","DP":"PX","SP":"VDD","GP":"A","BP":"VDD"},
+    "X2": {"DN":"Y","SN":"VSS","GN":"B","BN":"VSS","DP":"Y","SP":"PX","GP":"B","BP":"VDD"}
+  },
+  "network": {"pullup":"Two p-tier devices in series","pulldown":"Two n-tier devices in parallel"},
+  "pins": {"inputs":["A","B"],"output":["Y"],"power":["VDD","VSS"]},
+  "qualification": {"simulation":"not_run","electrical":"not_characterized","physical":"not_generated","silicon":"not_validated"}
+}
