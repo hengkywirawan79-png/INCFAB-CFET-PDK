@@ -1,0 +1,81 @@
+{
+  "contract_id": "INCFAB_SUBSYSTEM_INTERFACE_R01",
+  "status": "integration_contract_not_eda_standard",
+  "interfaces": [
+    {
+      "subsystem": "device_models",
+      "inputs": [
+        "device_id",
+        "polarity",
+        "geometry",
+        "model_backend"
+      ],
+      "outputs": [
+        "terminal_map",
+        "parameter_set",
+        "model_status"
+      ]
+    },
+    {
+      "subsystem": "process",
+      "inputs": [
+        "process_flow_id",
+        "module_dependencies",
+        "process_assumptions"
+      ],
+      "outputs": [
+        "process_graph_status",
+        "risk_register"
+      ]
+    },
+    {
+      "subsystem": "layout",
+      "inputs": [
+        "device_id",
+        "layer_map",
+        "geometry_constraints"
+      ],
+      "outputs": [
+        "layout_artifact",
+        "connectivity",
+        "verification_report"
+      ]
+    },
+    {
+      "subsystem": "characterization",
+      "inputs": [
+        "raw_iv_dataset",
+        "bias_conditions",
+        "temperature",
+        "provenance"
+      ],
+      "outputs": [
+        "vth",
+        "ss",
+        "dibl",
+        "gm",
+        "gds",
+        "fit_residuals"
+      ]
+    },
+    {
+      "subsystem": "reliability",
+      "inputs": [
+        "stress_conditions",
+        "model_coefficients",
+        "failure_criteria"
+      ],
+      "outputs": [
+        "degradation_metrics",
+        "failure_probability",
+        "assumption_status"
+      ]
+    }
+  ],
+  "global_rules": [
+    "SI units unless field explicitly states otherwise",
+    "all model coefficients carry provenance and calibration status",
+    "unmeasured parameters must be marked illustrative",
+    "no subsystem may report foundry qualification without external evidence"
+  ]
+}
