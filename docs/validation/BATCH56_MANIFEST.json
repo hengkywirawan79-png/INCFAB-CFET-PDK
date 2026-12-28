@@ -1,0 +1,18 @@
+{
+  "batch": 56,
+  "name": "CFET TCAD Extraction Pipeline",
+  "status": "assets_authored_calibration_pending",
+  "files": [
+    "tools/models/audit_extraction_dataset.py",
+    "tools/models/extract_transfer_metrics.py",
+    "pdk/models/extraction_protocol.json",
+    "tests/unit/test_batch56_extraction_pipeline.py",
+    "tests/fixtures/batch56_empty_dataset.csv",
+    "docs/validation/BATCH56_TCAD_EXTRACTION_PIPELINE.md"
+  ],
+  "tests_executed": false,
+  "tcad_data_supplied": false,
+  "parameter_fit_performed": false,
+  "compact_model_calibrated": false,
+  "foundry_qualified": false
+}
