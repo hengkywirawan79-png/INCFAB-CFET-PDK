@@ -1,0 +1,42 @@
+{
+  "module": "contact_and_local_interconnect",
+  "status": "conceptual_module_specification",
+  "stages": [
+    "contact_opening",
+    "precontact_surface_clean",
+    "contact_interface_formation",
+    "contact_fill",
+    "contact_planarization",
+    "local_interconnect_patterning",
+    "via_and_metal_stack"
+  ],
+  "controls": [
+    "contact_cd",
+    "overlay",
+    "contact_resistivity",
+    "liner_continuity",
+    "fill_voids",
+    "via_resistance",
+    "line_resistance",
+    "electromigration"
+  ],
+  "device_access": {
+    "N": [
+      "G_N",
+      "S_N",
+      "D_N"
+    ],
+    "P": [
+      "G_P",
+      "S_P",
+      "D_P"
+    ]
+  },
+  "verification": [
+    "kelvin_contact_structures",
+    "chain_resistance",
+    "via_chain_yield",
+    "cross_sectional_analysis"
+  ],
+  "warning": "Terminal naming describes desired electrical access, not a completed physical routing topology."
+}
