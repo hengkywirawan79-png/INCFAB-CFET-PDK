@@ -1,0 +1,26 @@
+{
+  "architecture_id": "INCFAB_CFET_SCL_PHYS_R01",
+  "status": "conceptual_physical_policy",
+  "layout_units": "database_unit_to_be_selected_per_technology",
+  "cell_organization": {
+    "row_based": "intended",
+    "site_width": "to_be_calibrated",
+    "site_height": "to_be_calibrated",
+    "single_height": "initial target, not fixed",
+    "multi_height": "allowed where pin access or sequential topology requires"
+  },
+  "cfet_constraints": [
+    "Represent N and P tiers explicitly in device-level source geometry.",
+    "Define gate/contact access for each tier before routing abstraction.",
+    "Reserve routing access for input, output, VDD and VSS.",
+    "Check inter-tier dielectric isolation and vertical contact clearance.",
+    "Model local interconnect and via stacks explicitly.",
+    "Assess thermal path and local self-heating for dense stacked cells."
+  ],
+  "physical_views": {
+    "lef": "not_generated_for_general_cell_set",
+    "gdsii": "not_generated_for_general_cell_set",
+    "mask_ready": false
+  },
+  "warning": "No numeric site, track, routing pitch or design-rule values are established by this architecture document."
+}
