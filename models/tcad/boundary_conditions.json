@@ -1,0 +1,15 @@
+{
+  "template_version":"0.1.0",
+  "solver_family":"drift_diffusion_electrostatics",
+  "terminals":[
+    {"name":"G_N","type":"voltage_contact","initial_v":0.0},
+    {"name":"D_N","type":"voltage_contact","initial_v":0.05},
+    {"name":"S_N","type":"voltage_contact","initial_v":0.0},
+    {"name":"G_P","type":"voltage_contact","initial_v":0.0},
+    {"name":"D_P","type":"voltage_contact","initial_v":-0.05},
+    {"name":"S_P","type":"voltage_contact","initial_v":0.0}
+  ],
+  "outer_boundary":{"type":"insulating_neumann","normal_displacement_flux":0.0},
+  "thermal_boundary":{"type":"adiabatic_placeholder"},
+  "warning":"Terminal placement, contact work functions, body/backgate terminals and thermal boundaries must match the actual generated structure."
+}
