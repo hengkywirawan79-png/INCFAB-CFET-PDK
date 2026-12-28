@@ -1,0 +1,23 @@
+{
+  "schema":"incfab.characterization.timing.v1",
+  "batch":45,
+  "status":"measurement_plan_not_measured",
+  "nominal_conditions":{"vdd_v":0.8,"temperature_k":300,"load_f":2e-15,"input_slew_s":1e-11},
+  "thresholds":{"clock_fraction":0.5,"output_fraction":0.5,"data_fraction":0.5,"reset_fraction":0.5},
+  "metrics":{
+    "clock_to_q_rise":"time from rising CLK 50% crossing to Q rising 50% crossing",
+    "clock_to_q_fall":"time from rising CLK 50% crossing to Q falling 50% crossing",
+    "setup":"time from D transition 50% crossing to active rising CLK 50% crossing",
+    "hold":"time from active rising CLK 50% crossing to D transition 50% crossing",
+    "recovery":"time from reset deassertion 50% crossing to next active rising CLK 50% crossing",
+    "removal":"time from active rising CLK 50% crossing to reset deassertion 50% crossing"
+  },
+  "sweep_plan":{
+    "setup_s":[2e-10,1.5e-10,1e-10,7.5e-11,5e-11,2.5e-11,1e-11],
+    "hold_s":[1e-11,2.5e-11,5e-11,7.5e-11,1e-10,1.5e-10,2e-10],
+    "recovery_s":[2e-10,1.5e-10,1e-10,7.5e-11,5e-11,2.5e-11],
+    "removal_s":[1e-11,2.5e-11,5e-11,7.5e-11,1e-10,1.5e-10]
+  },
+  "reporting":{"units":"seconds","must_record":"ngspice version, model revision, deck hash, conditions, trace and pass/fail criterion"},
+  "limitations":["No timing values are asserted by this file.","No process corners, statistical mismatch or silicon data.","Behavioral surrogate results are exploratory and cannot populate a production Liberty timing model."]
+}
