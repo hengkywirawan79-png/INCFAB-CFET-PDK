@@ -1,0 +1,13 @@
+{
+  "shapes":[
+    {"id":"A1","layer":"M1","net":"VDD","rect":[0.0,0.0,0.10,0.05]},
+    {"id":"A2","layer":"M1","net":"OUT","rect":[0.16,0.0,0.26,0.05]},
+    {"id":"A3","layer":"POLY","net":"IN","rect":[0.05,0.10,0.07,0.30]}
+  ],
+  "nets":[
+    {"name":"VDD","terminals":["INV/VDD","PDEV/S"]},
+    {"name":"VSS","terminals":["INV/VSS","NDEV/S"]},
+    {"name":"IN","terminals":["INV/A","NDEV/G","PDEV/G"]},
+    {"name":"OUT","terminals":["INV/Y","NDEV/D","PDEV/D"]}
+  ]
+}
