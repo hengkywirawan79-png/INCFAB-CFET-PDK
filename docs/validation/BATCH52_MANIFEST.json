@@ -1,0 +1,24 @@
+{
+  "batch": 52,
+  "name": "INCFAB Standard-Cell Functional Catalog",
+  "status": "catalog_and_generator_authored_tests_not_run",
+  "cell_count": 28,
+  "drive_strengths": {
+    "X1": "catalogued",
+    "X2": "planned_not_characterized",
+    "X4": "planned_not_characterized"
+  },
+  "outputs": [
+    "pdk/standard_cells/incfab_cell_catalog.json",
+    "tools/standard_cells/build_catalog.py",
+    "tests/unit/test_batch52_standard_cell_catalog.py",
+    "docs/validation/BATCH52_STANDARD_CELL_LIBRARY.md"
+  ],
+  "not_claimed": [
+    "transistor-level validation",
+    "physical LEF completeness",
+    "Liberty timing characterization",
+    "DRC/LVS",
+    "silicon qualification"
+  ]
+}
