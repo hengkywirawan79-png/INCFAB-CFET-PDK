@@ -1,0 +1,15 @@
+{
+  "release_candidate": "0.1.0-research",
+  "qualification_status": {
+    "configuration_integration": "implemented_as_basic_validators",
+    "python_test_execution": "not_verified_in_this_commit",
+    "verilog_a_compilation": "not_performed",
+    "spice_regression": "not_performed",
+    "physical_drc_lvs": "not_performed",
+    "tcad_correlation": "not_performed",
+    "silicon_validation": "not_performed",
+    "reliability_qualification": "not_performed",
+    "foundry_qualification": "not_performed"
+  },
+  "release_note": "Integration readiness is software organization and basic consistency only; it is not process or manufacturing readiness."
+}
