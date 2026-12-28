@@ -1,0 +1,20 @@
+{
+  "batch": 55,
+  "name": "CFET Compact Model Research Framework",
+  "status": "candidate_authored_validation_pending",
+  "outputs": [
+    "models/veriloga/incfab_cfet_compact.va",
+    "pdk/models/compact_model_parameters.json",
+    "pdk/models/extraction_dataset_schema.json",
+    "tools/models/evaluate_compact_model.py",
+    "tests/unit/test_batch55_compact_model.py",
+    "tests/fixtures/batch55_bias_points.csv",
+    "docs/validation/BATCH55_COMPACT_MODEL_FRAMEWORK.md"
+  ],
+  "terminal_count": 8,
+  "calibrated": false,
+  "veriloga_compiled": false,
+  "python_tests_executed": false,
+  "tcad_correlation": false,
+  "silicon_validation": false
+}
