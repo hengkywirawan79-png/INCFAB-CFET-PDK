@@ -1,0 +1,38 @@
+{
+  "profile_id": "INCFAB_CFET_UNIFIED_R01",
+  "release": "0.1.0-research-candidate",
+  "status": "research_integration_profile_not_foundry_qualified",
+  "device_families": [
+    "nfet_nanosheet",
+    "pfet_nanosheet",
+    "cfet_complementary_stack"
+  ],
+  "subsystems": {
+    "technology": "pdk/technology",
+    "devices": "pdk/devices",
+    "cells": "pdk/cells",
+    "corners": "pdk/corners/corner_map.json",
+    "process": "pdk/process",
+    "layout": "pdk/layout",
+    "verification": "pdk/verification",
+    "characterization": "pdk/characterization",
+    "reliability": "pdk/reliability",
+    "library": "pdk/library"
+  },
+  "checks": [
+    "configuration_presence",
+    "json_parse",
+    "device_reference_integrity",
+    "corner_coverage",
+    "process_flow_graph",
+    "reliability_assumption_disclosure"
+  ],
+  "qualification": {
+    "python_tests": "authored_not_execution_verified",
+    "spice": "not_simulator_verified",
+    "veriloga": "not_simulator_verified",
+    "tcad": "not_correlated",
+    "silicon": "not_validated",
+    "foundry": "not_qualified"
+  }
+}
