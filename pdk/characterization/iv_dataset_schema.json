@@ -1,0 +1,47 @@
+{
+  "schema_id": "INCFAB_IV_DATASET_R01",
+  "status": "input_contract_example_not_measured_data",
+  "transfer_csv": {
+    "required_columns": [
+      "vgs_v",
+      "id_a"
+    ],
+    "optional_columns": [
+      "vds_v",
+      "temperature_k",
+      "device_id",
+      "tier",
+      "polarity"
+    ],
+    "units": {
+      "vgs_v": "V",
+      "id_a": "A",
+      "vds_v": "V",
+      "temperature_k": "K"
+    },
+    "rules": [
+      "numeric finite values",
+      "record polarity and terminal-current sign convention",
+      "record measurement or simulation provenance",
+      "retain raw unfiltered data"
+    ]
+  },
+  "output_metrics": [
+    "constant_current_vth_v",
+    "subthreshold_swing_mV_dec",
+    "dibl_mV_V",
+    "gm_s",
+    "gds_s",
+    "contact_resistance_ohm",
+    "n_p_tier_mismatch"
+  ],
+  "provenance_required": [
+    "source_file",
+    "device_geometry",
+    "bias_conditions",
+    "temperature",
+    "instrument_or_simulator",
+    "date",
+    "processing_script_revision"
+  ]
+}
