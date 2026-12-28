@@ -1,0 +1,13 @@
+{
+  "device_id":"INCFAB_NFET_NANOSHEET_R01",
+  "device_class":"single_tier_nanosheet_fet",
+  "polarity":"n",
+  "model_reference":"models/analytical/incfab_cfet_compact.py",
+  "verilog_a_reference":"models/verilog-a/incfab_cfet_unified.va",
+  "terminal_order":["D_N","S_N","G_N","B_N"],
+  "geometry_parameters":{"gate_length_m":2.0e-8,"nanosheet_width_m":3.0e-8,"nanosheet_thickness_m":5.0e-9,"stack_count":1},
+  "electrical_parameters":{"vth_n_v":0.30,"beta_n_a_v2":0.001,"slope_n_v":0.08,"cox_n_f":1.0e-15},
+  "parameter_status":"illustrative_initial_values_not_extracted",
+  "body_effect":"not_included_in_current_dc_compact_interface",
+  "qualification":"research_only"
+}
