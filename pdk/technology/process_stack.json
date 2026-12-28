@@ -1,0 +1,14 @@
+{
+  "process_id":"INCFAB_CFET_STACK_RESEARCH_01",
+  "status":"conceptual_stack_not_process_recipe",
+  "architecture":"vertically_stacked_complementary_nanosheet",
+  "tiers":[
+    {"tier":"N","polarity":"n","channel_material":"silicon_assumed_placeholder","gate_architecture":"gate_all_around_nanosheet","workfunction_group":"WF_N_PLACEHOLDER"},
+    {"tier":"P","polarity":"p","channel_material":"silicon_assumed_placeholder","gate_architecture":"gate_all_around_nanosheet","workfunction_group":"WF_P_PLACEHOLDER"}
+  ],
+  "vertical_order":["N_TIER","INTERTIER_DIELECTRIC","P_TIER"],
+  "shared_regions":{"source_drain":"optional_shared_epitaxy_concept","gate":"independently_controlled_per_tier"},
+  "thermal_path":{"model":"lumped_or_external_3d_solver","parameters":"must_be_extracted"},
+  "unknowns":["epitaxy_sequence","selective_release","gate_fill","contact_module","thermal_budget","defectivity","yield"],
+  "warning":"This file is an architectural abstraction. It is not a fabrication sequence, recipe, or assertion that this integration is experimentally demonstrated."
+}
