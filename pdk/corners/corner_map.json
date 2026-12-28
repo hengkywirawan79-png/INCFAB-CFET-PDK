@@ -1,0 +1,13 @@
+{
+  "corner_set":"INCFAB_CFET_RESEARCH_CORNERS_01",
+  "status":"illustrative_scaling_factors_not_process_statistics",
+  "nominal":"TT",
+  "corners":{
+    "TT":{"mobility_n":1.0,"mobility_p":1.0,"vth_n":1.0,"vth_p":1.0,"cox":1.0},
+    "FF":{"mobility_n":1.15,"mobility_p":1.15,"vth_n":0.95,"vth_p":0.95,"cox":1.0},
+    "SS":{"mobility_n":0.85,"mobility_p":0.85,"vth_n":1.05,"vth_p":1.05,"cox":1.0},
+    "FS":{"mobility_n":1.15,"mobility_p":0.85,"vth_n":0.95,"vth_p":1.05,"cox":1.0},
+    "SF":{"mobility_n":0.85,"mobility_p":1.15,"vth_n":1.05,"vth_p":0.95,"cox":1.0}
+  },
+  "warning":"Factors are placeholders for software flow testing. They are not measured process distributions or statistical corner definitions."
+}
