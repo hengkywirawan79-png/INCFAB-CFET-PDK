@@ -1,0 +1,33 @@
+{
+  "batch": 41,
+  "title": "CFET inverter end-to-end validation",
+  "branch": "batch-41-cfet-inverter-validation",
+  "status": "implementation_assets_committed_simulation_not_run",
+  "tasks": [
+    {"id":"41.01","name":"Audit existing device models","artifact":"docs/validation/BATCH41_MODEL_AUDIT.md","status":"authored"},
+    {"id":"41.02","name":"Define inverter topology","artifact":"pdk/standard_cells/architectures/INV_X1_BATCH41_TOPOLOGY.json","status":"authored"},
+    {"id":"41.03","name":"Create transistor-level SPICE netlist","artifact":"tests/spice/cfet_inverter_dc.cir","status":"authored"},
+    {"id":"41.04","name":"Define model and test parameters","artifact":"pdk/characterization/batch41_inverter_conditions.json","status":"authored"},
+    {"id":"41.05","name":"Create DC testbench","artifact":"tests/spice/cfet_inverter_dc.cir","status":"authored"},
+    {"id":"41.06","name":"Define VTC result output","artifact":"results/batch41/cfet_inverter_dc.dat","status":"pending_simulation"},
+    {"id":"41.07","name":"Create transient testbench","artifact":"tests/spice/cfet_inverter_transient.cir","status":"authored"},
+    {"id":"41.08","name":"Create trace metrics utility","artifact":"tools/spice/analyze_inverter_trace.py","status":"authored"},
+    {"id":"41.09","name":"Create static asset tests","artifact":"tests/unit/test_batch41_inverter_assets.py","status":"authored_not_executed"},
+    {"id":"41.10","name":"Document acceptance and evidence","artifact":"docs/validation/BATCH41_INVERTER_VALIDATION.md","status":"authored"}
+  ],
+  "release_gate": {
+    "python_tests": "not_run",
+    "ngspice_dc": "not_run",
+    "ngspice_transient": "not_run",
+    "vtc_review": "pending",
+    "transient_metrics": "pending",
+    "silicon_validation": "not_applicable_to_research_surrogate",
+    "foundry_qualification": "not_performed"
+  },
+  "limitations": [
+    "Uses existing reduced-order behavioral surrogate.",
+    "Illustrative model parameters are not measured or extracted.",
+    "No calibrated coupled CFET compact model is claimed.",
+    "No physical layout, DRC, LVS, PEX, TCAD correlation, silicon validation, or foundry qualification is included."
+  ]
+}
