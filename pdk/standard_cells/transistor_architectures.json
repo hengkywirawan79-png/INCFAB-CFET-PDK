@@ -1,0 +1,256 @@
+{
+  "schema": "incfab.transistor_cell_architecture.v1",
+  "model_reference": "INCFAB_CFET_RESEARCH",
+  "model_pin_order": [
+    "DN",
+    "SN",
+    "GN",
+    "BN",
+    "DP",
+    "SP",
+    "GP",
+    "BP"
+  ],
+  "status": "research_topology_only",
+  "sizing": {
+    "X1": {
+      "BETAN": 0.001,
+      "BETAP": 0.001
+    },
+    "X2": {
+      "BETAN": 0.002,
+      "BETAP": 0.002
+    },
+    "X4": {
+      "BETAN": 0.004,
+      "BETAP": 0.004
+    },
+    "note": "BETAN/BETAP are behavioral surrogate coefficients, not physical width or calibrated drive-strength values."
+  },
+  "cells": [
+    {
+      "name": "INV_X1",
+      "base_name": "INV",
+      "implementation_kind": "paired_cfet",
+      "network": "DN=Y,SN=VSS,GN=A,BN=VSS;DP=Y,SP=VDD,GP=A,BP=VDD",
+      "notes": "Complementary N/P branches in one CFET research subcircuit.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "BUF_X1",
+      "base_name": "BUF",
+      "implementation_kind": "hierarchical",
+      "network": "INV_X1 followed by INV_X1",
+      "notes": "Two-stage inverter chain.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NAND2_X1",
+      "base_name": "NAND2",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches series; P branches parallel",
+      "notes": "One paired CFET instance per input; N terminals form series chain, P drains share Y.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NAND3_X1",
+      "base_name": "NAND3",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches series; P branches parallel",
+      "notes": "Three-input extension of NAND2.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NAND4_X1",
+      "base_name": "NAND4",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches series; P branches parallel",
+      "notes": "Four-input extension of NAND2.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NOR2_X1",
+      "base_name": "NOR2",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches parallel; P branches series",
+      "notes": "One paired CFET instance per input; N drains share Y, P terminals form series chain.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NOR3_X1",
+      "base_name": "NOR3",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches parallel; P branches series",
+      "notes": "Three-input extension of NOR2.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "NOR4_X1",
+      "base_name": "NOR4",
+      "implementation_kind": "paired_cfet_stack",
+      "network": "N branches parallel; P branches series",
+      "notes": "Four-input extension of NOR2.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "AND2_X1",
+      "base_name": "AND2",
+      "implementation_kind": "hierarchical",
+      "network": "NAND2 followed by INV",
+      "notes": "Two-cell Boolean decomposition.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "AND3_X1",
+      "base_name": "AND3",
+      "implementation_kind": "hierarchical",
+      "network": "NAND3 followed by INV",
+      "notes": "Two-cell Boolean decomposition.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "OR2_X1",
+      "base_name": "OR2",
+      "implementation_kind": "hierarchical",
+      "network": "NOR2 followed by INV",
+      "notes": "Two-cell Boolean decomposition.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "OR3_X1",
+      "base_name": "OR3",
+      "implementation_kind": "hierarchical",
+      "network": "NOR3 followed by INV",
+      "notes": "Two-cell Boolean decomposition.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "XOR2_X1",
+      "base_name": "XOR2",
+      "implementation_kind": "hierarchical",
+      "network": "Four-NAND network",
+      "notes": "Standard four-NAND decomposition.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "XNOR2_X1",
+      "base_name": "XNOR2",
+      "implementation_kind": "hierarchical",
+      "network": "XOR2 followed by INV",
+      "notes": "Boolean complement of XOR.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "MUX2_X1",
+      "base_name": "MUX2",
+      "implementation_kind": "hierarchical",
+      "network": "INV + two AND2 + OR2",
+      "notes": "Select-controlled data path.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "AOI21_X1",
+      "base_name": "AOI21",
+      "implementation_kind": "hierarchical",
+      "network": "AND2 then OR2 then INV",
+      "notes": "Y = NOT((A AND B) OR C).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "AOI22_X1",
+      "base_name": "AOI22",
+      "implementation_kind": "hierarchical",
+      "network": "two AND2 + OR2 + INV",
+      "notes": "Y = NOT((A AND B) OR (C AND D)).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "AOI211_X1",
+      "base_name": "AOI211",
+      "implementation_kind": "hierarchical",
+      "network": "AND2 + two OR branches + INV",
+      "notes": "Y = NOT((A AND B) OR C OR D).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "OAI21_X1",
+      "base_name": "OAI21",
+      "implementation_kind": "hierarchical",
+      "network": "OR2 then AND2 then INV",
+      "notes": "Y = NOT((A OR B) AND C).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "OAI22_X1",
+      "base_name": "OAI22",
+      "implementation_kind": "hierarchical",
+      "network": "two OR2 + AND2 + INV",
+      "notes": "Y = NOT((A OR B) AND (C OR D)).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "OAI211_X1",
+      "base_name": "OAI211",
+      "implementation_kind": "hierarchical",
+      "network": "OR2 + two AND branches + INV",
+      "notes": "Y = NOT((A OR B) AND C AND D).",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "HA_X1",
+      "base_name": "HA",
+      "implementation_kind": "hierarchical",
+      "network": "XOR2 + AND2",
+      "notes": "SUM=A XOR B; COUT=A AND B.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "FA_X1",
+      "base_name": "FA",
+      "implementation_kind": "hierarchical",
+      "network": "two XOR2 + carry majority network",
+      "notes": "SUM=A XOR B XOR CI; CO=AB+ACI+BCI.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "DLATCH_X1",
+      "base_name": "DLATCH",
+      "implementation_kind": "sequential_wrapper",
+      "network": "Existing INCFAB_DLATCH",
+      "notes": "Latch wrapper; internal transistor-level timing not characterized.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "DFF_X1",
+      "base_name": "DFF",
+      "implementation_kind": "sequential_wrapper",
+      "network": "Existing INCFAB_DFF",
+      "notes": "Master-slave latch architecture; not physically validated.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "DFFR_X1",
+      "base_name": "DFFR",
+      "implementation_kind": "sequential_wrapper",
+      "network": "Existing INCFAB_DFFR",
+      "notes": "Active-low asynchronous reset wrapper.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "DFFS_X1",
+      "base_name": "DFFS",
+      "implementation_kind": "sequential_wrapper",
+      "network": "Set-dominant reset/set implementation pending",
+      "notes": "Behavioral reference only; SPICE implementation deferred.",
+      "validation": "not_simulated_or_physical_verified"
+    },
+    {
+      "name": "DFFRS_X1",
+      "base_name": "DFFRS",
+      "implementation_kind": "sequential_wrapper",
+      "network": "Reset/set implementation pending",
+      "notes": "Behavioral reference only; SPICE implementation deferred.",
+      "validation": "not_simulated_or_physical_verified"
+    }
+  ]
+}
