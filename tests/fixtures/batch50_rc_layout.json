@@ -1,0 +1,10 @@
+{
+  "shapes":[
+    {"id":"M1_VDD","layer":"M1","net":"VDD","rect":[0.0,0.0,1.0,0.1]},
+    {"id":"M1_OUT","layer":"M1","net":"OUT","rect":[0.0,0.2,1.0,0.3]},
+    {"id":"M2_IN","layer":"M2","net":"IN","rect":[0.1,0.5,0.2,1.5]}
+  ],
+  "contacts_vias":[
+    {"id":"VIA_OUT_M1_M2","net":"OUT","resistance_ohm":4.5}
+  ]
+}
