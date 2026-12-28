@@ -33,15 +33,15 @@ def emit_verilog(data):
   out.append("  "+c["verilog_body"])
   out.extend(["endmodule",""])
  out.extend(["`default_nettype wire",""])
- return "\\n".join(out)
+ return "\n".join(out)
 def main():
  p=argparse.ArgumentParser();p.add_argument("catalog",type=Path);p.add_argument("--verilog",type=Path,required=True);p.add_argument("--audit",type=Path,required=True);a=p.parse_args()
  data=json.loads(a.catalog.read_text());errors=validate(data)
  report={"cell_count":len(data.get("cells",[])),"errors":errors,"status":"catalog_valid" if not errors else "catalog_invalid",
  "drive_strength_variants":data.get("drive_strength_policy",{}),"physical_signoff":False,"timing_signoff":False}
  a.audit.parent.mkdir(parents=True,exist_ok=True);a.verilog.parent.mkdir(parents=True,exist_ok=True)
- a.audit.write_text(json.dumps(report,indent=2)+"\\n")
- if errors: raise SystemExit("\\n".join(errors))
+ a.audit.write_text(json.dumps(report,indent=2)+"\n")
+ if errors: raise SystemExit("\n".join(errors))
  a.verilog.write_text(emit_verilog(data))
  print(json.dumps(report,indent=2))
 if __name__=="__main__":main()
