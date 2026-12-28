@@ -31,8 +31,6 @@ def emit_library():
          "* Uses paired N/P reduced-order CFET behavioral surrogate.",
          "* Not calibrated compact models, physical transistor sizing, or signoff.",
          '.include "models/spice/incfab_cfet_subckt.spice"',
-         '.include "models/spice/incfab_logic_primitives.spice"',
-         '.include "models/spice/incfab_sequential_cells.spice"',
          ""]
     out += [".subckt INCFAB_INV A Y VDD VSS",
             "XCF Y VSS A VSS Y VDD A VDD INCFAB_CFET_RESEARCH",
