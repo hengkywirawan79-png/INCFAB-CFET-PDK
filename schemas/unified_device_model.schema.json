@@ -24,7 +24,7 @@
         "vth_v":{"type":"number"},
         "mobility_m2_vs":{"type":"number","exclusiveMinimum":0},
         "cox_f_m2":{"type":"number","exclusiveMinimum":0},
-        "dib l_v_per_v":{"type":"number","minimum":0},
+        "dibl_v_per_v":{"type":"number","minimum":0},
         "series_resistance_ohm":{"type":"number","minimum":0}
       },"additionalProperties":true
     },
