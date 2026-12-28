@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://incfab.example/schemas/geometry.schema.json",
+  "title": "INCFAB CFET Geometry Parameters",
+  "description": "Research schema; dimensions are user-supplied and are not process design rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["architecture_id", "stack_order", "gate_length_m"],
+  "properties": {
+    "architecture_id": {"type": "string", "minLength": 1},
+    "stack_order": {"enum": ["n_bottom_p_top", "p_bottom_n_top", "unspecified"]},
+    "gate_length_m": {"type": "number", "exclusiveMinimum": 0},
+    "effective_channel_length_m": {"type": "number", "exclusiveMinimum": 0},
+    "sheet_width_m": {"type": "number", "exclusiveMinimum": 0},
+    "sheet_thickness_m": {"type": "number", "exclusiveMinimum": 0},
+    "vertical_stack_pitch_m": {"type": "number", "exclusiveMinimum": 0},
+    "gate_dielectric_thickness_m": {"type": "number", "exclusiveMinimum": 0},
+    "geometry_source": {"type": "string"},
+    "evidence_status": {"enum": ["PROPOSED", "ANALYTICAL", "SIMULATED", "MEASURED", "QUALIFIED"]}
+  }
+}
