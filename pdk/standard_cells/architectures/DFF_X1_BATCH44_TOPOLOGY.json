@@ -1,0 +1,11 @@
+{
+  "schema":"incfab.scl.cell_architecture.v1",
+  "cell_id":"DFF_X1_BATCH44",
+  "status":"research_topology",
+  "logic_function":"positive-edge-triggered D flip-flop",
+  "subcircuit":"INCFAB_DFF",
+  "pins":{"inputs":["D","CLK"],"outputs":["Q","QB"],"power":["VDD","VSS"]},
+  "implementation":"master-slave latch pair; master transparent low, slave transparent high",
+  "clock_edge":"rising",
+  "qualification":{"simulation":"not_run","characterization":"not_done","layout":"not_generated","silicon":"not_validated"}
+}
