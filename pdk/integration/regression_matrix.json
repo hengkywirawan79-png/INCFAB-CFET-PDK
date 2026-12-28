@@ -1,0 +1,59 @@
+{
+  "matrix_id": "INCFAB_CFET_REGRESSION_R01",
+  "status": "planned_automation_matrix",
+  "groups": [
+    {
+      "name": "configuration",
+      "checks": [
+        "manifest_parse",
+        "device_registry_integrity",
+        "technology_layer_uniqueness",
+        "corner_presence"
+      ]
+    },
+    {
+      "name": "process",
+      "checks": [
+        "process_graph_dependencies",
+        "process_parameter_catalog_parse",
+        "process_risk_register_parse"
+      ]
+    },
+    {
+      "name": "electrical",
+      "checks": [
+        "compact_model_smoke",
+        "charge_conservation",
+        "I-V_extraction_unit_tests",
+        "tier_mismatch_metrics"
+      ]
+    },
+    {
+      "name": "physical",
+      "checks": [
+        "layout_constraint_checks",
+        "overlay_analysis",
+        "intertier_clearance",
+        "GDS_stream_structure"
+      ]
+    },
+    {
+      "name": "reliability",
+      "checks": [
+        "BTI_function_domain",
+        "HCI_function_domain",
+        "TDDB_probability_bounds",
+        "electromigration_positive_lifetime",
+        "thermal_network_response"
+      ]
+    }
+  ],
+  "not_yet_automated": [
+    "full DRC/LVS",
+    "SPICE simulator convergence",
+    "Verilog-A compilation",
+    "3D TCAD correlation",
+    "silicon correlation",
+    "foundry qualification"
+  ]
+}
