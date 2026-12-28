@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://incfab.example/schemas/cfet_stack.schema.json",
+  "title": "INCFAB CFET Stack Geometry",
+  "type": "object",
+  "required": ["lch_m", "width_m", "n_thickness_m", "p_thickness_m", "interlayer_gap_m"],
+  "properties": {
+    "lch_m": {"type": "number", "exclusiveMinimum": 0},
+    "width_m": {"type": "number", "exclusiveMinimum": 0},
+    "n_thickness_m": {"type": "number", "exclusiveMinimum": 0},
+    "p_thickness_m": {"type": "number", "exclusiveMinimum": 0},
+    "interlayer_gap_m": {"type": "number", "exclusiveMinimum": 0},
+    "dielectric_k": {"type": "number", "exclusiveMinimum": 0, "default": 3.9},
+    "overlap_area_m2": {"type": "number", "exclusiveMinimum": 0}
+  },
+  "additionalProperties": false
+}
