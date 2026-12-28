@@ -1,0 +1,30 @@
+// INCFAB unified stacked N/P CFET behavioral interface.
+// Research prototype only: equations are simplified and uncalibrated.
+`include "constants.vams"
+`include "disciplines.vams"
+module incfab_cfet_unified(dn,sn,gn,bn,dp,sp,gp,bp);
+  inout dn,sn,gn,bn,dp,sp,gp,bp;
+  electrical dn,sn,gn,bn,dp,sp,gp,bp;
+  parameter real vthn=0.30, vthp=0.30;
+  parameter real betan=1e-3, betap=1e-3;
+  parameter real slopen=0.08, slopep=0.08;
+  parameter real cgn=1e-15, cgp=1e-15;
+  parameter real c_np=0.0;
+  real un1,un2,up1,up2,idn,idp,qgn,qdn,qsn,qgp,qdp,qsp,qbn,qbp;
+  analog begin
+    un1=slopen*ln(1.0+limexp((V(gn,sn)-vthn)/slopen));
+    un2=slopen*ln(1.0+limexp((V(gn,dn)-vthn)/slopen));
+    up1=slopep*ln(1.0+limexp((-V(gp,sp)-vthp)/slopep));
+    up2=slopep*ln(1.0+limexp((-V(gp,dp)-vthp)/slopep));
+    idn=0.5*betan*(un1*un1-un2*un2);
+    idp=0.5*betap*(up1*up1-up2*up2);
+    qgn=cgn*(V(gn,sn)-vthn);
+    qdn=-0.5*qgn; qsn=-0.5*qgn; qbn=-(qgn+qdn+qsn);
+    qgp=cgp*(-V(gp,sp)-vthp);
+    qdp=-0.5*qgp; qsp=-0.5*qgp; qbp=-(qgp+qdp+qsp);
+    I(dn,sn) <+ idn; I(dp,sp) <+ -idp;
+    I(gn,bn) <+ ddt(qgn); I(dn,bn) <+ ddt(qdn); I(sn,bn) <+ ddt(qsn);
+    I(gp,bp) <+ ddt(qgp); I(dp,bp) <+ ddt(qdp); I(sp,bp) <+ ddt(qsp);
+    I(gn,gp) <+ c_np*ddt(V(gn,gp));
+  end
+endmodule
