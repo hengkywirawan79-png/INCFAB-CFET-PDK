@@ -1,0 +1,10 @@
+{
+  "schema":"incfab.scl.cell_architecture.v1",
+  "cell_id":"DLATCH_X1_BATCH44",
+  "status":"research_topology",
+  "logic_function":"level-sensitive D latch; transparent when EN=1",
+  "subcircuit":"INCFAB_DLATCH",
+  "pins":{"inputs":["D","EN"],"outputs":["Q","QB"],"power":["VDD","VSS"]},
+  "implementation":"NAND-based gated SR latch",
+  "qualification":{"simulation":"not_run","characterization":"not_done","layout":"not_generated","silicon":"not_validated"}
+}
