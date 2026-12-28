@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://incfab.example/schemas/device_parameters.schema.json",
+  "title": "INCFAB CFET Device Parameters",
+  "description": "Polarity-specific analytical model input; not a foundry parameter set.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["device_id", "polarity", "width_m", "length_m", "mobility_m2_vs", "oxide_capacitance_f_m2", "threshold_v"],
+  "properties": {
+    "device_id": {"type": "string", "minLength": 1},
+    "polarity": {"enum": ["n", "p"]},
+    "width_m": {"type": "number", "exclusiveMinimum": 0},
+    "length_m": {"type": "number", "exclusiveMinimum": 0},
+    "mobility_m2_vs": {"type": "number", "exclusiveMinimum": 0},
+    "oxide_capacitance_f_m2": {"type": "number", "exclusiveMinimum": 0},
+    "threshold_v": {"type": "number", "minimum": 0},
+    "body_effect_gamma_v_sqrt_v": {"type": "number", "minimum": 0, "default": 0},
+    "surface_potential_v": {"type": "number", "exclusiveMinimum": 0, "default": 0.7},
+    "mobility_temp_exponent": {"type": "number", "minimum": 0, "default": 1.5},
+    "reference_temperature_k": {"type": "number", "exclusiveMinimum": 0, "default": 300},
+    "parameter_source": {"type": "string"},
+    "evidence_status": {"enum": ["PROPOSED", "ANALYTICAL", "SIMULATED", "MEASURED", "QUALIFIED"]}
+  }
+}
