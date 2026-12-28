@@ -1,0 +1,716 @@
+{
+  "schema": "incfab.standard_cell_catalog.v1",
+  "library": "INCFAB_CFET_RESEARCH",
+  "technology": "CFET research placeholder",
+  "supply_pins": [
+    "VDD",
+    "VSS"
+  ],
+  "drive_strength_policy": {
+    "variants": [
+      "X1",
+      "X2",
+      "X4"
+    ],
+    "status": "planned_only",
+    "note": "Drive variants do not yet have validated transistor widths, area, LEF geometry, Liberty timing, or power data."
+  },
+  "cells": [
+    {
+      "name": "INV_X1",
+      "base_name": "INV",
+      "kind": "combinational",
+      "inputs": [
+        "A"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~A;",
+      "liberty_function": "~A",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "BUF_X1",
+      "base_name": "BUF",
+      "kind": "combinational",
+      "inputs": [
+        "A"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A;",
+      "liberty_function": "A",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NAND2_X1",
+      "base_name": "NAND2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A & B);",
+      "liberty_function": "!(A * B)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NAND3_X1",
+      "base_name": "NAND3",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A & B & C);",
+      "liberty_function": "!(A * B * C)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NAND4_X1",
+      "base_name": "NAND4",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A & B & C & D);",
+      "liberty_function": "!(A * B * C * D)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NOR2_X1",
+      "base_name": "NOR2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A | B);",
+      "liberty_function": "!(A + B)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NOR3_X1",
+      "base_name": "NOR3",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A | B | C);",
+      "liberty_function": "!(A + B + C)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "NOR4_X1",
+      "base_name": "NOR4",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A | B | C | D);",
+      "liberty_function": "!(A + B + C + D)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "AND2_X1",
+      "base_name": "AND2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A & B;",
+      "liberty_function": "A * B",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "AND3_X1",
+      "base_name": "AND3",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A & B & C;",
+      "liberty_function": "A * B * C",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "OR2_X1",
+      "base_name": "OR2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A | B;",
+      "liberty_function": "A + B",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "OR3_X1",
+      "base_name": "OR3",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A | B | C;",
+      "liberty_function": "A + B + C",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "XOR2_X1",
+      "base_name": "XOR2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = A ^ B;",
+      "liberty_function": "A ^ B",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "XNOR2_X1",
+      "base_name": "XNOR2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~(A ^ B);",
+      "liberty_function": "!(A ^ B)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "MUX2_X1",
+      "base_name": "MUX2",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "S"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = S ? B : A;",
+      "liberty_function": "(!S * A) + (S * B)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "AOI21_X1",
+      "base_name": "AOI21",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A & B) | C);",
+      "liberty_function": "!((A * B) + C)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "AOI22_X1",
+      "base_name": "AOI22",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A & B) | (C & D));",
+      "liberty_function": "!((A * B) + (C * D))",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "AOI211_X1",
+      "base_name": "AOI211",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A & B) | C | D);",
+      "liberty_function": "!((A * B) + C + D)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "OAI21_X1",
+      "base_name": "OAI21",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A | B) & C);",
+      "liberty_function": "!((A + B) * C)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "OAI22_X1",
+      "base_name": "OAI22",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A | B) & (C | D));",
+      "liberty_function": "!((A + B) * (C + D))",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "OAI211_X1",
+      "base_name": "OAI211",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "verilog_body": "assign Y = ~((A | B) & C & D);",
+      "liberty_function": "!((A + B) * C * D)",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "HA_X1",
+      "base_name": "HA",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "SUM",
+        "COUT"
+      ],
+      "verilog_body": "assign SUM = A ^ B; assign COUT = A & B;",
+      "liberty_function": "SUM=A^B; COUT=A*B",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "FA_X1",
+      "base_name": "FA",
+      "kind": "combinational",
+      "inputs": [
+        "A",
+        "B",
+        "CI"
+      ],
+      "outputs": [
+        "SUM",
+        "CO"
+      ],
+      "verilog_body": "assign SUM = A ^ B ^ CI; assign CO = (A & B) | (A & CI) | (B & CI);",
+      "liberty_function": "SUM=A^B^CI; CO=AB+ACI+BCI",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "DLATCH_X1",
+      "base_name": "DLATCH",
+      "kind": "sequential",
+      "inputs": [
+        "D",
+        "EN"
+      ],
+      "outputs": [
+        "Q"
+      ],
+      "verilog_body": "always @* if (EN) Q = D;",
+      "liberty_function": "latch",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "DFF_X1",
+      "base_name": "DFF",
+      "kind": "sequential",
+      "inputs": [
+        "D",
+        "CLK"
+      ],
+      "outputs": [
+        "Q"
+      ],
+      "verilog_body": "always @(posedge CLK) Q <= D;",
+      "liberty_function": "IQ",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "DFFR_X1",
+      "base_name": "DFFR",
+      "kind": "sequential",
+      "inputs": [
+        "D",
+        "CLK",
+        "RN"
+      ],
+      "outputs": [
+        "Q"
+      ],
+      "verilog_body": "always @(posedge CLK or negedge RN) if (!RN) Q <= 1'b0; else Q <= D;",
+      "liberty_function": "IQ",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "DFFS_X1",
+      "base_name": "DFFS",
+      "kind": "sequential",
+      "inputs": [
+        "D",
+        "CLK",
+        "SN"
+      ],
+      "outputs": [
+        "Q"
+      ],
+      "verilog_body": "always @(posedge CLK or negedge SN) if (!SN) Q <= 1'b1; else Q <= D;",
+      "liberty_function": "IQ",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    },
+    {
+      "name": "DFFRS_X1",
+      "base_name": "DFFRS",
+      "kind": "sequential",
+      "inputs": [
+        "D",
+        "CLK",
+        "RN",
+        "SN"
+      ],
+      "outputs": [
+        "Q"
+      ],
+      "verilog_body": "always @(posedge CLK or negedge RN or negedge SN) if (!RN) Q <= 1'b0; else if (!SN) Q <= 1'b1; else Q <= D;",
+      "liberty_function": "IQ",
+      "drive_strength": "X1",
+      "variants": [
+        "X1",
+        "X2",
+        "X4"
+      ],
+      "implementation_status": "functional_reference_only",
+      "physical_status": "not_characterized_or_routed",
+      "timing_status": "not_characterized",
+      "notes": "Boolean/behavioral reference only; transistor topology, sizing, timing and physical geometry require validation."
+    }
+  ]
+}
