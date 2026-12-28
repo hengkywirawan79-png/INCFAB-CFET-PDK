@@ -1,0 +1,15 @@
+* N/P CFET gate transfer sweep; simulator adaptation may be required.
+.include "../../models/spice/incfab_cfet_subckt.spice"
+VDD dn 0 0.5
+VSSN sn 0 0
+VSSP sp 0 0
+VBP bn 0 0
+VBN bp 0 0
+VGN gn 0 0
+VGP gp 0 0
+XU dn sn gn bn 0 sp gp bp INCFAB_CFET_RESEARCH
+.control
+dc VGN 0 0.8 0.01
+wrdata cfet_dc_transfer.dat v(gn) i(VDD)
+.endc
+.end
