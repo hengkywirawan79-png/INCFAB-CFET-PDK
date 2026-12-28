@@ -1,0 +1,39 @@
+{
+  "convention_id": "INCFAB_SCL_PIN_R01",
+  "status": "logical_interface_convention",
+  "power_pins": [
+    "VDD",
+    "VSS"
+  ],
+  "common_pin_rules": [
+    "Inputs use A, B, C, D, S, CLK, RESET, SET, EN as applicable.",
+    "Outputs use Y, Q, QN, CO as applicable.",
+    "Active-low pins carry suffix _N.",
+    "Power pins are explicit in physical and timing views."
+  ],
+  "cfet_device_terminals": {
+    "n_tier": [
+      "D_N",
+      "G_N",
+      "S_N",
+      "B_N"
+    ],
+    "p_tier": [
+      "D_P",
+      "G_P",
+      "S_P",
+      "B_P"
+    ]
+  },
+  "logical_inverter_mapping": {
+    "input": "A",
+    "output": "Y",
+    "n_gate": "G_N",
+    "p_gate": "G_P",
+    "n_drain": "D_N",
+    "p_drain": "D_P",
+    "low_rail": "VSS",
+    "high_rail": "VDD"
+  },
+  "architecture_warning": "This mapping is a logical contract, not proof of physically shared terminals or independent gate accessibility. Contact and terminal topology must be resolved per device."
+}
