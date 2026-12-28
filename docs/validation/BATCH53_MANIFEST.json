@@ -1,0 +1,20 @@
+{
+  "batch": 53,
+  "name": "CFET Transistor Cell Architectures",
+  "status": "topology_metadata_and_generator_authored_tests_not_run",
+  "cell_count": 28,
+  "outputs": [
+    "pdk/standard_cells/transistor_architectures.json",
+    "tools/standard_cells/build_transistor_library.py",
+    "tests/unit/test_batch53_transistor_library.py",
+    "docs/validation/BATCH53_TRANSISTOR_CELL_ARCHITECTURES.md"
+  ],
+  "not_claimed": [
+    "calibrated compact model",
+    "physical transistor dimensions",
+    "SPICE simulation pass",
+    "optimized cell layouts",
+    "Liberty characterization",
+    "silicon validation"
+  ]
+}
