@@ -1,0 +1,40 @@
+{
+  "plan_id": "INCFAB_SCL_CHAR_R01",
+  "status": "planned_not_executed",
+  "conditions": {
+    "process_corners": [
+      "TT",
+      "SS",
+      "FF",
+      "FS",
+      "SF"
+    ],
+    "temperature_k": "to_be_defined_and_supported_by_model",
+    "supply_voltage_v": "per_characterized_operating_range",
+    "input_slew": "sweep_required",
+    "output_load": "sweep_required"
+  },
+  "metrics": [
+    "cell_rise",
+    "cell_fall",
+    "rise_transition",
+    "fall_transition",
+    "input_capacitance",
+    "internal_power",
+    "switching_power",
+    "leakage_power",
+    "short_circuit_current",
+    "setup_time",
+    "hold_time",
+    "recovery_time",
+    "removal_time",
+    "clock_to_q"
+  ],
+  "requirements": [
+    "Use calibrated device models before publishing production Liberty tables.",
+    "Record model revision, simulator, version, temperature, voltage, input slew and output load.",
+    "Keep raw waveforms and extraction scripts.",
+    "Do not extrapolate beyond characterized ranges without explicit flags.",
+    "Separate measured, TCAD-derived and analytical data."
+  ]
+}
