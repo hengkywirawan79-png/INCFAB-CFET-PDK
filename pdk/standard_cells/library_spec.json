@@ -1,0 +1,69 @@
+{
+  "library_id": "INCFAB_CFET_SCL",
+  "version": "0.1.0-dev",
+  "status": "architecture_specification",
+  "device_architecture": "complementary_stacked_nfet_pfet_research_concept",
+  "units": {
+    "length": "nm_for_layout_parameters_and_m_for_device_config",
+    "voltage": "V",
+    "current": "A",
+    "time": "s",
+    "capacitance": "F",
+    "power": "W"
+  },
+  "naming": {
+    "pattern": "<FUNCTION><DRIVE>_<VARIANT>",
+    "examples": [
+      "INV_X1",
+      "NAND2_X1",
+      "AOI21_X2",
+      "DFFRQ_X1"
+    ],
+    "drive_suffixes": [
+      "X1",
+      "X2",
+      "X4",
+      "X8",
+      "X16"
+    ],
+    "variant_suffixes": [
+      "",
+      "_R",
+      "_S",
+      "_LVT",
+      "_HVT"
+    ],
+    "rule": "Only publish a suffix when the corresponding electrical or physical variant is separately defined and characterized."
+  },
+  "cell_height_policy": {
+    "unit": "site_height",
+    "initial_target": "single_height",
+    "multi_height_allowed": [
+      "2H",
+      "3H"
+    ],
+    "status": "to_be_determined_from_cfET_layout_and_routing"
+  },
+  "views_required": [
+    "functional_verilog",
+    "transistor_spice_or_cdl",
+    "liberty_timing_power",
+    "lef_abstract",
+    "gdsii_layout",
+    "schematic",
+    "characterization_data",
+    "verification_evidence"
+  ],
+  "qualification_states": [
+    "concept",
+    "schematic_defined",
+    "functional_verified",
+    "electrical_characterized",
+    "physical_abstract_defined",
+    "layout_generated",
+    "drc_verified",
+    "lvs_verified",
+    "silicon_correlated"
+  ],
+  "release_rule": "A cell must not claim a view or qualification state until its artifact and evidence exist."
+}
