@@ -1,0 +1,10 @@
+{
+ "constraint_set":"INCFAB_CFET_LAYOUT_CONCEPT_R01",
+ "units":"nm",
+ "status":"illustrative_only_not_drc_rules",
+ "minimums":{"gate_to_contact_spacing_nm":5.0,"n_to_p_projection_spacing_nm":8.0,"contact_width_nm":6.0,"metal_width_nm":5.0,"via_width_nm":5.0},
+ "alignment":{"n_p_max_overlay_nm":3.0,"independent_gate_required":true},
+ "shared_source_drain":{"allowed":true,"requires_explicit_mode_selection":true},
+ "cell":{"origin":"lower_left","grid_nm":1.0},
+ "warning":"These numbers are software test parameters only and are not process capability or design-rule recommendations."
+}
