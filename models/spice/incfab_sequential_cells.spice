@@ -1,0 +1,42 @@
+* INCFAB Batch 44 sequential logic wrappers.
+* All cells use the Batch 43 NAND/INV/AND/OR research primitives.
+* These are topology demonstrations over a reduced-order behavioral surrogate.
+.include "models/spice/incfab_logic_primitives.spice"
+
+* Active-low asynchronous reset D latch.
+.subckt INCFAB_DLATCHR D EN RST_N Q QB VDD VSS
+XDI D DB VDD VSS INCFAB_INV
+XSR D EN SRB VDD VSS INCFAB_NAND2
+XRR DB EN RRB_RAW VDD VSS INCFAB_NAND2
+XRST RST_N RSTB VDD VSS INCFAB_INV
+XSG SRB RSTB SBR VDD VSS INCFAB_OR2
+XRG RRB_RAW RST_N RBR VDD VSS INCFAB_AND2
+XQ SBR QB Q VDD VSS INCFAB_NAND2
+XQB RBR Q QB VDD VSS INCFAB_NAND2
+.ends INCFAB_DLATCHR
+
+.subckt INCFAB_DLATCH D EN Q QB VDD VSS
+XL D EN VDD VDD Q QB VDD VSS INCFAB_DLATCHR
+.ends INCFAB_DLATCH
+
+* Positive-edge-triggered D flip-flop: master transparent low, slave transparent high.
+.subckt INCFAB_DFF D CLK Q QB VDD VSS
+XCLKI CLK CLKB VDD VSS INCFAB_INV
+XM D CLKB VDD VDD QM QMB VDD VSS INCFAB_DLATCHR
+XS QM CLK VDD VDD Q QB VDD VSS INCFAB_DLATCHR
+.ends INCFAB_DFF
+
+* Positive-edge-triggered DFF with active-low asynchronous clear.
+.subckt INCFAB_DFFR D CLK RST_N Q QB VDD VSS
+XCLKI CLK CLKB VDD VSS INCFAB_INV
+XM D CLKB RST_N QM QMB VDD VSS INCFAB_DLATCHR
+XS QM CLK RST_N Q QB VDD VSS INCFAB_DLATCHR
+.ends INCFAB_DFFR
+
+* Four-bit positive-edge register with common active-low asynchronous clear.
+.subckt INCFAB_REG4 D0 D1 D2 D3 CLK RST_N Q0 Q1 Q2 Q3 VDD VSS
+XFF0 D0 CLK RST_N Q0 QB0 VDD VSS INCFAB_DFFR
+XFF1 D1 CLK RST_N Q1 QB1 VDD VSS INCFAB_DFFR
+XFF2 D2 CLK RST_N Q2 QB2 VDD VSS INCFAB_DFFR
+XFF3 D3 CLK RST_N Q3 QB3 VDD VSS INCFAB_DFFR
+.ends INCFAB_REG4
