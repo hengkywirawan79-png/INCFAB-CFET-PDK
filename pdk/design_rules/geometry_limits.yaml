@@ -1,0 +1,22 @@
+schema_version: 0.1
+status: research_placeholder_not_fabrication_rules
+units: SI
+cfet:
+  gate_length_m:
+    minimum: null
+    nominal_reference: 2.0e-8
+  nanosheet_width_m:
+    minimum: null
+    nominal_reference: 3.0e-8
+  nanosheet_thickness_m:
+    minimum: null
+    nominal_reference: 5.0e-9
+  interlayer_spacing_m:
+    minimum: null
+    nominal_reference: 1.0e-8
+  stack_count:
+    minimum: 1
+    maximum: null
+notes:
+  - Null limits mean no manufacturable design rule has been established.
+  - Reference values are illustrative model inputs, not process capability claims.
