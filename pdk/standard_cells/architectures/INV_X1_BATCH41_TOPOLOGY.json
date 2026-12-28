@@ -1,0 +1,13 @@
+{
+  "schema": "incfab.scl.cell_architecture.v1",
+  "cell_id": "INV_X1_BATCH41",
+  "status": "research_testbench_topology",
+  "device_model": "models/spice/incfab_cfet_subckt.spice",
+  "subcircuit": "INCFAB_CFET_RESEARCH",
+  "subcircuit_pin_order": ["DN", "SN", "GN", "BN", "DP", "SP", "GP", "BP"],
+  "connections": {"DN":"OUT","SN":"VSS","GN":"IN","BN":"VSS","DP":"OUT","SP":"VDD","GP":"IN","BP":"VDD"},
+  "pins": {"input":["IN"],"output":["OUT"],"power":["VDD","VSS"]},
+  "logic_function": "OUT = NOT(IN)",
+  "load": "Explicit output capacitor in testbench; not a characterized cell load.",
+  "qualification": {"netlist":"authored","simulation":"not_run_by_commit","electrical":"not_characterized","layout":"not_generated","drc_lvs":"not_performed","silicon":"not_validated"}
+}
