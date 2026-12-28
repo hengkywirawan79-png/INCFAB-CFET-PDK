@@ -1,0 +1,13 @@
+{
+  "process_stack_id": "INCFAB_CFET_RESEARCH_STACK_PLACEHOLDER",
+  "cells": {
+    "INV_X1": {"width":0.24,"height":0.24,"inputs":["A"],"topology":"INV_X1"},
+    "NAND2_X1": {"width":0.32,"height":0.24,"inputs":["A","B"],"topology":"NAND2_X1"},
+    "NOR2_X1": {"width":0.32,"height":0.24,"inputs":["A","B"],"topology":"NOR2_X1"},
+    "AND2_X1": {"width":0.40,"height":0.24,"inputs":["A","B"],"topology":"AND2_X1"},
+    "OR2_X1": {"width":0.40,"height":0.24,"inputs":["A","B"],"topology":"OR2_X1"},
+    "XOR2_X1": {"width":0.56,"height":0.24,"inputs":["A","B"],"topology":"XOR2_X1"},
+    "DLATCH_X1": {"width":0.64,"height":0.24,"inputs":["D","EN"],"topology":"DLATCH_X1"},
+    "DFF_X1": {"width":0.80,"height":0.24,"inputs":["D","CLK"],"topology":"DFF_X1"}
+  }
+}
