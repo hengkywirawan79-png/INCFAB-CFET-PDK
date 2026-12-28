@@ -1,0 +1,21 @@
+name: Research PDK configuration checks
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'pdk/**'
+      - 'tools/pdk/**'
+      - 'tests/**'
+      - '.github/workflows/pdk-validation.yml'
+jobs:
+  config-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate unified PDK profile
+        run: python tools/pdk/pdk_cli.py validate --root .
+      - name: Run integration tests
+        run: python -m unittest discover -s tests/integration -v
