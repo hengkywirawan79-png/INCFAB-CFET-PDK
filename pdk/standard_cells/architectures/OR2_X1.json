@@ -1,0 +1,48 @@
+{
+  "schema": "incfab.scl.cell_architecture.v1",
+  "status": "conceptual_transistor_topology_not_electrically_characterized",
+  "device_architecture": "stacked_complementary_n_p_research_device",
+  "required_validation": [
+    "truth_table",
+    "DC_transfer",
+    "rise_fall_delay",
+    "input_capacitance",
+    "leakage",
+    "short_circuit_current",
+    "layout_pin_access",
+    "DRC",
+    "LVS"
+  ],
+  "qualification": {
+    "functional": "logic_expression_declared_not_simulated",
+    "electrical": "not_characterized",
+    "physical": "not_generated",
+    "silicon": "not_validated"
+  },
+  "cell_id": "OR2_X1",
+  "pins": {
+    "inputs": [
+      "A",
+      "B"
+    ],
+    "outputs": [
+      "Y"
+    ],
+    "power": [
+      "VDD",
+      "VSS"
+    ]
+  },
+  "logic_function": "Y = A | B",
+  "topology": "NOR2_X1 followed by INV_X1; preserve explicit internal net N_OR2",
+  "network_description": "NOR2_X1 followed by INV_X1; preserve explicit internal net N_OR2",
+  "internal_nodes": [
+    "N_OR2"
+  ],
+  "assumptions": [
+    "All N-tier and P-tier gate terminals for a logical input must receive the intended control signal.",
+    "Descriptions define logical network connectivity only; CFET tier contacts, local interconnect, device geometry and parasitics are not specified.",
+    "AND/OR cells are represented as compound gate constructions pending area/delay optimization; synthesis may map them to equivalent complex cells.",
+    "Device widths, stack compensation and drive strength require calibrated compact models and characterization."
+  ]
+}
