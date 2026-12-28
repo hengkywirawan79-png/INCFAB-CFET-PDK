@@ -1,0 +1,11 @@
+{
+  "cell_id":"INCFAB_CFET_INV_X1_RESEARCH",
+  "cell_type":"complementary_inverter",
+  "status":"schematic_level_example_not_layout_qualified",
+  "devices":{"pull_down":"INCFAB_NFET_NANOSHEET_R01","pull_up":"INCFAB_PFET_NANOSHEET_R01"},
+  "nets":{"input":["G_N","G_P"],"output":["D_N","D_P"],"low":["S_N"],"high":["S_P"],"body_n":["B_N"],"body_p":["B_P"]},
+  "assumptions":["N and P gates driven by common logical input","N and P drains connected to common logical output","source rails are separate supply nets"],
+  "electrical_checks_required":["dc_transfer","static_noise_margin","short_circuit_current","load_transient","leakage"],
+  "layout_checks_required":["tier_alignment","gate_independence","contact_access","intertier_clearance","thermal_path"],
+  "qualification":"not_simulated_not_layout_extracted"
+}
