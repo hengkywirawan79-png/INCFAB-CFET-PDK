@@ -1,0 +1,16 @@
+{
+  "symbol_id":"INCFAB_CFET_4T_STACK",
+  "version":"0.1.0-research",
+  "terminals":[
+    {"name":"G_N","role":"n_device_gate"},
+    {"name":"D_N","role":"n_device_drain"},
+    {"name":"S_N","role":"n_device_source"},
+    {"name":"B_N","role":"n_device_body_or_backgate"},
+    {"name":"G_P","role":"p_device_gate"},
+    {"name":"D_P","role":"p_device_drain"},
+    {"name":"S_P","role":"p_device_source"},
+    {"name":"B_P","role":"p_device_body_or_backgate"},
+    {"name":"TH","role":"optional_thermal_node"}
+  ],
+  "warning":"This is a logical terminal map. Physical pin access, shared terminals, and layout topology must be defined per process integration."
+}
