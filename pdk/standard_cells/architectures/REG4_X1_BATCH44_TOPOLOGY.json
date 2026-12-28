@@ -1,0 +1,10 @@
+{
+  "schema":"incfab.scl.cell_architecture.v1",
+  "cell_id":"REG4_X1_BATCH44",
+  "status":"research_macro",
+  "logic_function":"four-bit positive-edge register with common active-low asynchronous clear",
+  "subcircuit":"INCFAB_REG4",
+  "pins":{"inputs":["D0","D1","D2","D3","CLK","RST_N"],"outputs":["Q0","Q1","Q2","Q3"],"power":["VDD","VSS"]},
+  "implementation":"four instances of INCFAB_DFFR",
+  "qualification":{"simulation":"not_run","characterization":"not_done","layout":"not_generated","silicon":"not_validated"}
+}
