@@ -1,0 +1,113 @@
+{
+  "schema": "incfab.scl.cell_architecture.v1",
+  "cell_id": "NOR4_X1",
+  "status": "conceptual_transistor_topology_not_electrically_characterized",
+  "device_architecture": "stacked_complementary_n_p_research_device",
+  "pins": {
+    "inputs": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "outputs": [
+      "Y"
+    ],
+    "power": [
+      "VDD",
+      "VSS"
+    ]
+  },
+  "logic_function": "Y = !(A | B | C | D)",
+  "topology": "parallel_n_series_p",
+  "pull_down_network": [
+    {
+      "instance": "MN_A",
+      "tier": "N",
+      "gate": "A",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    },
+    {
+      "instance": "MN_B",
+      "tier": "N",
+      "gate": "B",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    },
+    {
+      "instance": "MN_C",
+      "tier": "N",
+      "gate": "C",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    },
+    {
+      "instance": "MN_D",
+      "tier": "N",
+      "gate": "D",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    }
+  ],
+  "pull_up_network": [
+    {
+      "instance": "MP_A",
+      "tier": "P",
+      "gate": "A",
+      "drain": "PINT1",
+      "source": "VDD",
+      "body": "B_P"
+    },
+    {
+      "instance": "MP_B",
+      "tier": "P",
+      "gate": "B",
+      "drain": "PINT2",
+      "source": "PINT1",
+      "body": "B_P"
+    },
+    {
+      "instance": "MP_C",
+      "tier": "P",
+      "gate": "C",
+      "drain": "PINT3",
+      "source": "PINT2",
+      "body": "B_P"
+    },
+    {
+      "instance": "MP_D",
+      "tier": "P",
+      "gate": "D",
+      "drain": "Y",
+      "source": "PINT3",
+      "body": "B_P"
+    }
+  ],
+  "assumptions": [
+    "N and P gate control for each logical input must be routed to the appropriate tier gate terminals.",
+    "Series/parallel connectivity is a logical transistor-network description; exact physical contacts and internal node routing are not defined.",
+    "Device sizing is deferred to characterization and technology calibration."
+  ],
+  "required_validation": [
+    "truth_table",
+    "DC_transfer",
+    "rise_fall_delay",
+    "input_capacitance",
+    "leakage",
+    "short_circuit_current",
+    "layout_pin_access",
+    "DRC",
+    "LVS"
+  ],
+  "qualification": {
+    "functional": "logic_expression_declared_not_simulated",
+    "electrical": "not_characterized",
+    "physical": "not_generated",
+    "silicon": "not_validated"
+  }
+}
