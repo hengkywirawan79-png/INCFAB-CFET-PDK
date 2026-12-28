@@ -1,0 +1,20 @@
+{
+  "technology_id":"INCFAB_CFET_RESEARCH_TECH",
+  "version":"0.1.0-research",
+  "status":"logical_layer_map_not_mask_data",
+  "units":"SI",
+  "layers":[
+    {"name":"ACTIVE_N","layer":1,"datatype":0,"purpose":"n_tier_active_concept"},
+    {"name":"ACTIVE_P","layer":2,"datatype":0,"purpose":"p_tier_active_concept"},
+    {"name":"GATE_N","layer":3,"datatype":0,"purpose":"n_gate_concept"},
+    {"name":"GATE_P","layer":4,"datatype":0,"purpose":"p_gate_concept"},
+    {"name":"SHARED_SD","layer":5,"datatype":0,"purpose":"shared_source_drain_concept"},
+    {"name":"INNER_SPACER","layer":6,"datatype":0,"purpose":"inner_spacer_concept"},
+    {"name":"INTERTIER_DIELECTRIC","layer":7,"datatype":0,"purpose":"intertier_insulator_concept"},
+    {"name":"CONTACT","layer":8,"datatype":0,"purpose":"contact_concept"},
+    {"name":"VIA","layer":9,"datatype":0,"purpose":"interconnect_via_concept"},
+    {"name":"METAL1","layer":10,"datatype":0,"purpose":"local_interconnect_concept"},
+    {"name":"BOUNDARY","layer":99,"datatype":0,"purpose":"cell_boundary"}
+  ],
+  "warning":"Layer/datatype numbers are software identifiers only. They are not foundry mask layer assignments or a manufacturing process definition."
+}
