@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://incfab.example/schemas/unified_device_model.schema.json",
+  "title": "INCFAB CFET Unified Device Model",
+  "type": "object",
+  "required": ["model_id", "model_version", "polarity", "geometry", "electrical", "temperature"],
+  "properties": {
+    "model_id": {"type":"string","pattern":"^INCFAB-CFET-[A-Z0-9-]+$"},
+    "model_version": {"type":"string"},
+    "polarity": {"enum":["n","p","complementary"]},
+    "geometry": {
+      "type":"object","required":["gate_length_m","nanosheet_width_m","nanosheet_thickness_m","stack_count"],
+      "properties": {
+        "gate_length_m":{"type":"number","exclusiveMinimum":0},
+        "nanosheet_width_m":{"type":"number","exclusiveMinimum":0},
+        "nanosheet_thickness_m":{"type":"number","exclusiveMinimum":0},
+        "stack_count":{"type":"integer","minimum":1},
+        "interlayer_spacing_m":{"type":"number","minimum":0}
+      },"additionalProperties":false
+    },
+    "electrical": {
+      "type":"object","required":["vth_v","mobility_m2_vs","cox_f_m2"],
+      "properties": {
+        "vth_v":{"type":"number"},
+        "mobility_m2_vs":{"type":"number","exclusiveMinimum":0},
+        "cox_f_m2":{"type":"number","exclusiveMinimum":0},
+        "dib l_v_per_v":{"type":"number","minimum":0},
+        "series_resistance_ohm":{"type":"number","minimum":0}
+      },"additionalProperties":true
+    },
+    "temperature":{"type":"object","required":["nominal_k","minimum_k","maximum_k"],
+      "properties":{"nominal_k":{"type":"number","exclusiveMinimum":0},"minimum_k":{"type":"number","exclusiveMinimum":0},"maximum_k":{"type":"number","exclusiveMinimum":0}},
+      "additionalProperties":false},
+    "process_corner":{"enum":["TT","SS","FF","SF","FS"]},
+    "provenance":{"type":"object","properties":{"source_type":{"enum":["assumption","TCAD","measurement","literature"]},"source_reference":{"type":"string"},"calibration_status":{"enum":["uncalibrated","partially_calibrated","calibrated"]}}}
+  },
+  "additionalProperties": false
+}
