@@ -1,8 +1,8 @@
 // INCFAB CFET compact-model research candidate.
 // Eight terminals: DN SN GN BN DP SP GP BP.
 // Dual-channel behavioral formulation; not calibrated or simulator-qualified.
-include "constants.vams"
-include "disciplines.vams"
+`include "constants.vams"
+`include "disciplines.vams"
 
 module incfab_cfet_compact(DN,SN,GN,BN,DP,SP,GP,BP);
   inout DN,SN,GN,BN,DP,SP,GP,BP;
