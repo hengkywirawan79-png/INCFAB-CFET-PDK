@@ -1,0 +1,17 @@
+{
+  "batch":42,
+  "title":"CFET NAND2 and NOR2 implementation",
+  "branch":"batch-42-cfet-nand-nor",
+  "status":"assets_authored_simulation_not_run",
+  "deliverables":[
+    "pdk/standard_cells/architectures/NAND2_X1_BATCH42_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/NOR2_X1_BATCH42_TOPOLOGY.json",
+    "tests/spice/cfet_nand2_transient.cir",
+    "tests/spice/cfet_nor2_transient.cir",
+    "pdk/characterization/batch42_logic_conditions.json",
+    "tests/unit/test_batch42_logic_assets.py",
+    "docs/validation/BATCH42_NAND_NOR_VALIDATION.md"
+  ],
+  "gates":{"python_tests":"not_run","ngspice_nand2":"not_run","ngspice_nor2":"not_run","truth_table_review":"pending","electrical_characterization":"pending","layout_drc_lvs":"not_performed","silicon_validation":"not_performed","foundry_qualification":"not_performed"},
+  "limitations":["Behavioral surrogate only.","No calibrated compact model or measured parameters.","No physical layout or silicon validation."]
+}
