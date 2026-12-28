@@ -1,0 +1,35 @@
+{
+  "module": "inner_outer_spacer_process",
+  "status": "conceptual_module_specification",
+  "inner_spacer": {
+    "sequence": [
+      "recess sacrificial layer ends",
+      "selective dielectric fill",
+      "etchback_or_trim"
+    ],
+    "metrics": [
+      "recess_depth",
+      "lateral_uniformity",
+      "void_fraction",
+      "interface_quality"
+    ]
+  },
+  "outer_spacer": {
+    "sequence": [
+      "conformal dielectric deposition",
+      "anisotropic spacer etch"
+    ],
+    "metrics": [
+      "sidewall_thickness",
+      "footing",
+      "corner_coverage",
+      "etch_damage"
+    ]
+  },
+  "coupling_risks": [
+    "inner-spacer variation changes source_drain underlap",
+    "outer-spacer variation changes gate_to_contact spacing",
+    "etch damage can increase leakage"
+  ],
+  "warning": "Sequence is generic; specific chemistry and dimensions require experimental process development."
+}
