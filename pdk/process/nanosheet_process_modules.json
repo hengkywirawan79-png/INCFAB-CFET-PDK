@@ -1,0 +1,31 @@
+{
+  "module": "nanosheet_stack_formation_and_release",
+  "status": "conceptual_module_specification",
+  "formation": {
+    "candidate_approach": "alternating sacrificial and channel layers followed by patterning",
+    "controlled_parameters": [
+      "channel_layer_thickness_nm",
+      "sacrificial_layer_thickness_nm",
+      "sheet_pitch_nm",
+      "stack_count",
+      "etch_bias_nm"
+    ]
+  },
+  "release": {
+    "candidate_approach": "selective sacrificial-layer removal to release channel sheets",
+    "controlled_parameters": [
+      "etch_selectivity",
+      "lateral_etch_rate",
+      "overetch_fraction",
+      "sheet_sag",
+      "surface_roughness"
+    ]
+  },
+  "acceptance_metrics": [
+    "per_sheet_thickness_uniformity",
+    "sheet_spacing_uniformity",
+    "release_completeness",
+    "channel_surface_integrity"
+  ],
+  "warning": "No material stack, etchant, temperature, pressure or process window is prescribed."
+}
