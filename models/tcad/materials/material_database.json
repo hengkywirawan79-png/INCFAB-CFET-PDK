@@ -1,0 +1,12 @@
+{
+  "database_version":"0.1.0-research",
+  "status":"placeholder_properties_not_calibrated",
+  "materials":{
+    "silicon":{"class":"semiconductor","relative_permittivity":11.7,"bandgap_ev_300k":1.12,"thermal_conductivity_w_mk":130},
+    "sio2":{"class":"dielectric","relative_permittivity":3.9,"thermal_conductivity_w_mk":1.4},
+    "high_k_generic":{"class":"dielectric","relative_permittivity":20.0,"thermal_conductivity_w_mk":1.0},
+    "metal_gate_generic":{"class":"conductor","relative_permittivity":null,"thermal_conductivity_w_mk":20.0},
+    "interlayer_dielectric_generic":{"class":"dielectric","relative_permittivity":4.0,"thermal_conductivity_w_mk":1.0}
+  },
+  "warning":"Values are illustrative defaults for software plumbing. Replace with temperature-, process- and material-specific characterized data."
+}
