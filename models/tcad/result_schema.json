@@ -1,0 +1,27 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"INCFAB TCAD Run Result",
+  "type":"object",
+  "required":["run_id","tool","tool_version","input_commit","status","bias","metrics"],
+  "properties":{
+    "run_id":{"type":"string"},
+    "tool":{"type":"string"},
+    "tool_version":{"type":"string"},
+    "input_commit":{"type":"string"},
+    "status":{"enum":["not_run","converged","not_converged","failed"]},
+    "bias":{"type":"object","additionalProperties":{"type":"number"}},
+    "mesh":{"type":"object","properties":{"nodes":{"type":"integer","minimum":0},"elements":{"type":"integer","minimum":0},"levels":{"type":"integer","minimum":0}}},
+    "metrics":{"type":"object","properties":{
+      "id_a_per_um":{"type":"number"},
+      "ig_a_per_um":{"type":"number"},
+      "vth_v":{"type":"number"},
+      "ss_mv_dec":{"type":"number"},
+      "dibl_mv_v":{"type":"number"},
+      "peak_field_v_m":{"type":"number"},
+      "peak_temperature_k":{"type":"number"}
+    }},
+    "artifacts":{"type":"array","items":{"type":"string"}},
+    "notes":{"type":"string"}
+  },
+  "additionalProperties":false
+}
