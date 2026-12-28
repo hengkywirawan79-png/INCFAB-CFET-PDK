@@ -1,0 +1,40 @@
+{
+  "module": "tier_specific_source_drain_epitaxy",
+  "status": "conceptual_module_specification",
+  "n_tier": {
+    "intent": "low-resistance n-type source/drain regions",
+    "controls": [
+      "selective_growth_rate",
+      "dopant_activation",
+      "faceting",
+      "stress_transfer",
+      "defect_density"
+    ]
+  },
+  "p_tier": {
+    "intent": "low-resistance p-type source/drain regions",
+    "controls": [
+      "selective_growth_rate",
+      "dopant_activation",
+      "faceting",
+      "stress_transfer",
+      "defect_density"
+    ]
+  },
+  "shared_epitaxy_option": {
+    "status": "research_only",
+    "requirements": [
+      "electrical isolation assessment",
+      "3d morphology assessment",
+      "dopant cross-contamination study",
+      "contact access study"
+    ]
+  },
+  "measurements": [
+    "sheet_or_contact_resistance",
+    "junction_leakage",
+    "cross_sectional_morphology",
+    "composition_and_dopant_profile"
+  ],
+  "warning": "No specific epitaxial material or dopant recipe is asserted."
+}
