@@ -1,0 +1,10 @@
+{
+  "technology_id":"INCFAB_RC_PLACEHOLDER_01",
+  "units":{"geometry":"um","resistivity":"ohm*um","capacitance":"fF"},
+  "layers":{
+    "M1":{"thickness_um":0.04,"resistivity_ohm_um":0.003,"ground_cap_ff_per_um2":0.02,"fringe_cap_ff_per_um":0.01,"coupling_cap_ff_per_um":0.015},
+    "M2":{"thickness_um":0.05,"resistivity_ohm_um":0.0035,"ground_cap_ff_per_um2":0.015,"fringe_cap_ff_per_um":0.008,"coupling_cap_ff_per_um":0.012},
+    "POLY":{"thickness_um":0.02,"resistivity_ohm_um":0.02,"ground_cap_ff_per_um2":0.03,"fringe_cap_ff_per_um":0.02,"coupling_cap_ff_per_um":0.01}
+  },
+  "warning":"All values are invented research placeholders for software testing; they are not measured, calibrated, or associated with a foundry process."
+}
