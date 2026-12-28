@@ -1,0 +1,63 @@
+{
+  "plan_id": "INCFAB_SCL_VERIFY_R01",
+  "status": "planned_not_executed",
+  "stages": [
+    {
+      "name": "functional",
+      "methods": [
+        "truth_table",
+        "sequential_state_transition",
+        "reset_set_priority",
+        "unknown_state_policy"
+      ]
+    },
+    {
+      "name": "electrical",
+      "methods": [
+        "dc_transfer",
+        "noise_margin",
+        "delay_slew",
+        "leakage",
+        "dynamic_power",
+        "contention",
+        "short_circuit"
+      ]
+    },
+    {
+      "name": "physical",
+      "methods": [
+        "geometry_rule_check",
+        "pin_access",
+        "via_enclosure",
+        "intertier_clearance",
+        "routing_obstruction"
+      ]
+    },
+    {
+      "name": "connectivity",
+      "methods": [
+        "schematic_netlist_comparison",
+        "LVS"
+      ]
+    },
+    {
+      "name": "library_consistency",
+      "methods": [
+        "Liberty_pin_to_Verilog_pin_match",
+        "LEF_pin_to_GDS_pin_match",
+        "cell_name_and_footprint_match"
+      ]
+    }
+  ],
+  "evidence_fields": [
+    "git_commit",
+    "tool_name",
+    "tool_version",
+    "command",
+    "input_hashes",
+    "result",
+    "log_path",
+    "reviewer"
+  ],
+  "release_gate": "No signoff claim without actual tool logs and reviewed evidence."
+}
