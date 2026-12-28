@@ -1,0 +1,11 @@
+{
+  "pdk_name":"INCFAB-CFET-PDK",
+  "release":"0.1.0-research",
+  "status":"research_prototype",
+  "model_families":["analytical_python","verilog_a_preliminary"],
+  "schemas":["schemas/unified_device_model.schema.json","schemas/geometry.schema.json","schemas/device_parameters.schema.json","schemas/cfet_stack.schema.json"],
+  "design_rules":"pdk/design_rules/geometry_limits.yaml",
+  "symbols":"pdk/symbols/cfet_terminal_map.json",
+  "supported_process_corners":["TT","SS","FF","SF","FS"],
+  "qualification":{"python_tests":"authored_not_execution_verified","verilog_a":"not_simulator_verified","tcad_correlation":"not_performed","silicon_validation":"not_performed","foundry_qualification":"not_performed"}
+}
