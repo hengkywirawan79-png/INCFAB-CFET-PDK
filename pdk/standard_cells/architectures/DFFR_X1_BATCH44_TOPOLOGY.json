@@ -1,0 +1,11 @@
+{
+  "schema":"incfab.scl.cell_architecture.v1",
+  "cell_id":"DFFR_X1_BATCH44",
+  "status":"research_topology",
+  "logic_function":"positive-edge-triggered D flip-flop with active-low asynchronous clear",
+  "subcircuit":"INCFAB_DFFR",
+  "pins":{"inputs":["D","CLK","RST_N"],"outputs":["Q","QB"],"power":["VDD","VSS"]},
+  "reset":{"type":"asynchronous","polarity":"active_low","asserted_output":0},
+  "implementation":"two resettable level-sensitive latches in master-slave configuration",
+  "qualification":{"simulation":"not_run","characterization":"not_done","layout":"not_generated","silicon":"not_validated"}
+}
