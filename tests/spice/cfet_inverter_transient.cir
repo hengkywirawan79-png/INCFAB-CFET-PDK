@@ -1,0 +1,15 @@
+* INCFAB Batch 41 — inverter transient switching test.
+* Run from repository root after creating results/batch41.
+.include "models/spice/incfab_cfet_subckt.spice"
+.param VDDVAL=0.8
+VDD VDD 0 {VDDVAL}
+VIN IN 0 PULSE(0 {VDDVAL} 100p 10p 10p 500p 1n)
+XINV OUT 0 IN 0 OUT VDD IN VDD INCFAB_CFET_RESEARCH
+CLOAD OUT 0 2f
+.control
+set noaskquit
+tran 1p 3n
+wrdata results/batch41/cfet_inverter_transient.dat v(IN) v(OUT) i(VDD)
+quit
+.endc
+.end
