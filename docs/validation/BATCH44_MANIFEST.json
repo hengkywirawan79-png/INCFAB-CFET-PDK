@@ -1,0 +1,21 @@
+{
+  "batch":44,
+  "title":"CFET sequential cell architecture",
+  "branch":"batch-44-cfet-sequential-cells",
+  "status":"assets_authored_simulation_not_run",
+  "deliverables":[
+    "models/spice/incfab_sequential_cells.spice",
+    "pdk/standard_cells/architectures/DLATCH_X1_BATCH44_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/DFF_X1_BATCH44_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/DFFR_X1_BATCH44_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/REG4_X1_BATCH44_TOPOLOGY.json",
+    "pdk/characterization/batch44_sequential_conditions.json",
+    "tests/spice/cfet_dffr_transient.cir",
+    "tests/spice/cfet_dlatch_transient.cir",
+    "tests/spice/cfet_reg4_transient.cir",
+    "tests/unit/test_batch44_sequential_assets.py",
+    "docs/validation/BATCH44_SEQUENTIAL_VALIDATION.md"
+  ],
+  "gates":{"python_tests":"not_run","ngspice_dlatch":"not_run","ngspice_dffr":"not_run","ngspice_reg4":"not_run","timing_characterization":"not_done","layout_drc_lvs":"not_performed","silicon_validation":"not_performed","foundry_qualification":"not_performed"},
+  "limitations":["Behavioral surrogate only.","No measured compact-model parameters.","No setup/hold or metastability characterization.","No physical layout or silicon validation."]
+}
