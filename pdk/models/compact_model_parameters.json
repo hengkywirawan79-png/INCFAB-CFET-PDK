@@ -1,0 +1,55 @@
+{
+  "schema": "incfab.compact_model_parameters.v1",
+  "model": "INCFAB_CFET_COMPACT_RESEARCH",
+  "status": "uncalibrated_candidate",
+  "terminals": [
+    "DN",
+    "SN",
+    "GN",
+    "BN",
+    "DP",
+    "SP",
+    "GP",
+    "BP"
+  ],
+  "parameters": {
+    "VTHN": 0.3,
+    "VTHP": 0.3,
+    "BETAN": 0.001,
+    "BETAP": 0.001,
+    "NVTN": 0.08,
+    "NVTP": 0.08,
+    "LAMBDAN": 0.02,
+    "LAMBDAP": 0.02,
+    "CGN": 1e-15,
+    "CGP": 1e-15,
+    "CINTER": 0,
+    "RDN": 0,
+    "RSPN": 0,
+    "RDP": 0,
+    "RSPP": 0
+  },
+  "parameter_units": {
+    "VTHN": "V",
+    "VTHP": "V",
+    "BETAN": "A/V^2 surrogate coefficient",
+    "BETAP": "A/V^2 surrogate coefficient",
+    "NVTN": "V",
+    "NVTP": "V",
+    "LAMBDAN": "1/V",
+    "LAMBDAP": "1/V",
+    "CGN": "F",
+    "CGP": "F",
+    "CINTER": "F",
+    "RDN": "ohm",
+    "RSPN": "ohm",
+    "RDP": "ohm",
+    "RSPP": "ohm"
+  },
+  "limitations": [
+    "Parameters are illustrative placeholders, not extracted values.",
+    "Series-resistance parameters are reserved but not implemented in the current equations.",
+    "No body-effect, self-heating, noise, NQS, tunneling, quantum confinement, or process variation model.",
+    "No simulator or foundry qualification."
+  ]
+}
