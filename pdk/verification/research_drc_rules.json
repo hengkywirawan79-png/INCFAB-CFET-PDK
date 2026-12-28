@@ -1,0 +1,7 @@
+{
+  "rule_deck_id":"INCFAB_RESEARCH_RULES_PLACEHOLDER",
+  "units":"micron",
+  "min_width":{"ACTIVE_N":0.04,"ACTIVE_P":0.04,"POLY":0.02,"M1":0.04,"M2":0.04},
+  "min_spacing":{"ACTIVE_N":0.04,"ACTIVE_P":0.04,"POLY":0.04,"M1":0.04,"M2":0.04},
+  "note":"Illustrative rule values only; not extracted from a fabrication process."
+}
