@@ -1,0 +1,20 @@
+{
+  "batch":43,
+  "title":"AND2 OR2 XOR2 implementation",
+  "branch":"batch-43-cfet-and-or-xor",
+  "status":"assets_authored_simulation_not_run",
+  "deliverables":[
+    "models/spice/incfab_logic_primitives.spice",
+    "pdk/standard_cells/architectures/AND2_X1_BATCH43_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/OR2_X1_BATCH43_TOPOLOGY.json",
+    "pdk/standard_cells/architectures/XOR2_X1_BATCH43_TOPOLOGY.json",
+    "tests/spice/cfet_and2_transient.cir",
+    "tests/spice/cfet_or2_transient.cir",
+    "tests/spice/cfet_xor2_transient.cir",
+    "pdk/characterization/batch43_logic_conditions.json",
+    "tests/unit/test_batch43_logic_assets.py",
+    "docs/validation/BATCH43_AND_OR_XOR_VALIDATION.md"
+  ],
+  "gates":{"python_tests":"not_run","ngspice_and2":"not_run","ngspice_or2":"not_run","ngspice_xor2":"not_run","truth_table_review":"pending","layout_drc_lvs":"not_performed","silicon_validation":"not_performed","foundry_qualification":"not_performed"},
+  "limitations":["Behavioral surrogate only.","No measured compact-model parameters.","No physical layout or silicon validation."]
+}
