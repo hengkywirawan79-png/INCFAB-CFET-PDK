@@ -3,7 +3,7 @@
   "model_version":"0.1.0-research",
   "polarity":"p",
   "geometry":{"gate_length_m":20e-9,"nanosheet_width_m":30e-9,"nanosheet_thickness_m":5e-9,"stack_count":2,"interlayer_spacing_m":10e-9},
-  "electrical":{"vth_v":-0.30,"mobility_m2_vs":0.012,"cox_f_m2":0.02,"dib l_v_per_v":0.05,"series_resistance_ohm":150},
+  "electrical":{"vth_v":-0.30,"mobility_m2_vs":0.012,"cox_f_m2":0.02,"dibl_v_per_v":0.05,"series_resistance_ohm":150},
   "temperature":{"nominal_k":300,"minimum_k":250,"maximum_k":400},
   "process_corner":"TT",
   "provenance":{"source_type":"assumption","source_reference":"Illustrative placeholder; replace with calibrated data","calibration_status":"uncalibrated"}
