@@ -1,0 +1,68 @@
+{
+  "model_set": "INCFAB_CFET_RELIABILITY_R01",
+  "status": "illustrative_research_models_not_calibrated",
+  "units": {
+    "temperature": "K",
+    "voltage": "V",
+    "time": "s",
+    "current_density": "A_per_m2",
+    "electric_field": "V_per_m"
+  },
+  "models": [
+    {
+      "id": "BTI",
+      "form": "power_law",
+      "equation": "delta_vth = A * stress_time^n * exp(-Ea/(kB*T)) * voltage_factor",
+      "parameters": {
+        "A": "fit_parameter",
+        "n": "fit_parameter",
+        "Ea_eV": "fit_parameter",
+        "voltage_factor": "user_defined"
+      },
+      "failure_metric": "absolute_threshold_shift"
+    },
+    {
+      "id": "HCI",
+      "form": "power_law",
+      "equation": "damage = A * stress_time^n * exp(-Ea/(kB*T)) * field_factor",
+      "parameters": {
+        "A": "fit_parameter",
+        "n": "fit_parameter",
+        "Ea_eV": "fit_parameter",
+        "field_factor": "user_defined"
+      },
+      "failure_metric": "relative_drive_current_loss"
+    },
+    {
+      "id": "TDDB",
+      "form": "weibull_time_to_failure",
+      "equation": "F(t)=1-exp(-(t/eta)^beta)",
+      "parameters": {
+        "eta_s": "fit_parameter",
+        "beta": "fit_parameter"
+      },
+      "failure_metric": "dielectric_breakdown_probability"
+    },
+    {
+      "id": "electromigration",
+      "form": "black_equation",
+      "equation": "MTTF = A * J^(-n) * exp(Ea/(kB*T))",
+      "parameters": {
+        "A": "fit_parameter",
+        "n": "fit_parameter",
+        "Ea_eV": "fit_parameter"
+      },
+      "failure_metric": "interconnect_lifetime"
+    },
+    {
+      "id": "self_heating",
+      "form": "lumped_thermal_resistance",
+      "equation": "delta_T = power * Rth",
+      "parameters": {
+        "Rth_K_per_W": "must_be_extracted"
+      },
+      "failure_metric": "peak_junction_temperature"
+    }
+  ],
+  "warning": "No parameters are calibrated to INCFAB silicon, process data, or a qualified technology. Equations are screening-level abstractions only."
+}
