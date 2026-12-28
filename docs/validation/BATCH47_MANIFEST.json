@@ -1,0 +1,18 @@
+{
+  "batch":47,
+  "name":"INCFAB CFET LEF Physical Abstract Generator",
+  "status":"generator_and_illustrative_abstracts_authored_tests_not_run",
+  "outputs":[
+    "tools/lef/generate_lef.py",
+    "pdk/lef/incfab_physical_abstracts.json",
+    "tests/unit/test_batch47_lef_generator.py",
+    "docs/validation/BATCH47_LEF_GENERATOR.md"
+  ],
+  "not_claimed":[
+    "foundry process stack accuracy",
+    "DRC or LVS clean geometry",
+    "routability or pin-access validation",
+    "LEF parser compatibility validation",
+    "silicon or foundry qualification"
+  ]
+}
