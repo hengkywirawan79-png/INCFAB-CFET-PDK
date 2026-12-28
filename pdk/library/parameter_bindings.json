@@ -1,0 +1,16 @@
+{
+  "binding_set":"INCFAB_CFET_PARAMETER_BINDINGS_R01",
+  "status":"logical_bindings_not_simulator_calibrated",
+  "python_compact_model":{
+    "n_tier":{"vth_n_v":"electrical_parameters.vth_n_v","beta_n_a_v2":"electrical_parameters.beta_n_a_v2","slope_n_v":"electrical_parameters.slope_n_v","cox_n_f":"electrical_parameters.cox_n_f"},
+    "p_tier":{"vth_p_abs_v":"electrical_parameters.vth_p_abs_v","beta_p_a_v2":"electrical_parameters.beta_p_a_v2","slope_p_v":"electrical_parameters.slope_p_v","cox_p_f":"electrical_parameters.cox_p_f"}
+  },
+  "geometry_to_model":{
+    "gate_length_m":"geometry_parameters.gate_length_m",
+    "nanosheet_width_m":"geometry_parameters.nanosheet_width_m",
+    "nanosheet_thickness_m":"geometry_parameters.nanosheet_thickness_m",
+    "stack_count":"geometry_parameters.stack_count"
+  },
+  "unsupported_or_unbound":["body_effect_coefficients","gate_leakage","quantum_correction","non_quasi_static_states","distributed_self_heating","statistical_variability"],
+  "warning":"Binding names are metadata only. The current compact-model API must be checked before automatic parameter transfer."
+}
