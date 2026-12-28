@@ -1,0 +1,62 @@
+{
+  "register_id": "INCFAB_CFET_RISK_R01",
+  "status": "qualitative_research_risk_register",
+  "risks": [
+    {
+      "id": "R01",
+      "topic": "N/P tier overlay",
+      "failure": "tier misregistration reduces device symmetry or contact access",
+      "metric": "overlay vector distribution",
+      "mitigation": "alignment marks, overlay metrology, split-lot study"
+    },
+    {
+      "id": "R02",
+      "topic": "nanosheet thickness",
+      "failure": "drive-current and threshold dispersion",
+      "metric": "per-sheet thickness distribution",
+      "mitigation": "cross-sectional metrology and thickness SPC"
+    },
+    {
+      "id": "R03",
+      "topic": "gate length",
+      "failure": "short-channel behavior and variability",
+      "metric": "CD-SEM/TEM gate-length distribution",
+      "mitigation": "patterning process-window characterization"
+    },
+    {
+      "id": "R04",
+      "topic": "spacer variation",
+      "failure": "underlap and parasitic capacitance variation",
+      "metric": "inner/outer spacer thickness",
+      "mitigation": "recess/fill/etchback characterization"
+    },
+    {
+      "id": "R05",
+      "topic": "source-drain epitaxy",
+      "failure": "defects, resistance or leakage increase",
+      "metric": "defect density and contact/junction resistance",
+      "mitigation": "selectivity and morphology split-lot"
+    },
+    {
+      "id": "R06",
+      "topic": "inter-tier dielectric",
+      "failure": "leakage, breakdown or thermal coupling",
+      "metric": "thickness, leakage, breakdown, thermal resistance",
+      "mitigation": "material screening and reliability structures"
+    },
+    {
+      "id": "R07",
+      "topic": "contact resistance",
+      "failure": "series resistance and delay variation",
+      "metric": "Kelvin contact resistance distribution",
+      "mitigation": "interface and contact module optimization"
+    },
+    {
+      "id": "R08",
+      "topic": "thermal budget",
+      "failure": "lower-tier degradation during upper-tier processing",
+      "metric": "post-process electrical shifts",
+      "mitigation": "thermal exposure experiments and integration sequencing"
+    }
+  ]
+}
