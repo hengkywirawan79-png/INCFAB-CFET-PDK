@@ -1,0 +1,103 @@
+{
+  "catalog_id": "INCFAB_CFET_SCL_CATALOG_R01",
+  "status": "planned_cell_inventory",
+  "families": [
+    {
+      "name": "basic_logic",
+      "cells": [
+        "INV",
+        "BUF",
+        "NAND2",
+        "NAND3",
+        "NAND4",
+        "NOR2",
+        "NOR3",
+        "NOR4"
+      ]
+    },
+    {
+      "name": "compound_logic",
+      "cells": [
+        "AND2",
+        "AND3",
+        "OR2",
+        "OR3",
+        "AOI21",
+        "AOI22",
+        "AOI211",
+        "OAI21",
+        "OAI22",
+        "XOR2",
+        "XNOR2"
+      ]
+    },
+    {
+      "name": "multiplexer",
+      "cells": [
+        "MUX2",
+        "MUX4",
+        "MUX8"
+      ]
+    },
+    {
+      "name": "sequential",
+      "cells": [
+        "DFF",
+        "DFFR",
+        "DFFS",
+        "DFFRS",
+        "DFFE",
+        "SDFF",
+        "LAT",
+        "LATR",
+        "LATS"
+      ]
+    },
+    {
+      "name": "arithmetic",
+      "cells": [
+        "HA",
+        "FA",
+        "HS",
+        "FS",
+        "ADDER4"
+      ]
+    },
+    {
+      "name": "clock",
+      "cells": [
+        "CLKBUF",
+        "CLKINV",
+        "CLKAND2",
+        "CLKOR2"
+      ]
+    },
+    {
+      "name": "physical_only",
+      "cells": [
+        "TAP",
+        "FILL",
+        "DECAP",
+        "ENDCAP",
+        "TIEHI",
+        "TIELO"
+      ]
+    },
+    {
+      "name": "power_and_isolation",
+      "cells": [
+        "ISO",
+        "LS",
+        "PWRGATE"
+      ]
+    }
+  ],
+  "drive_strengths": [
+    "X1",
+    "X2",
+    "X4",
+    "X8",
+    "X16"
+  ],
+  "note": "Inventory only. Each cell/drive variant requires its own implementation and characterization."
+}
