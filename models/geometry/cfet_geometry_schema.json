@@ -1,0 +1,31 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"INCFAB CFET Geometry Research Schema",
+  "type":"object",
+  "required":["geometry_id","units","transport_axis","tiers"],
+  "properties":{
+    "geometry_id":{"type":"string"},
+    "units":{"const":"SI"},
+    "transport_axis":{"const":"X"},
+    "overlay_m":{"type":"object","properties":{"x":{"type":"number"},"y":{"type":"number"},"z":{"type":"number"}},"required":["x","y","z"]},
+    "tiers":{"type":"array","minItems":2,"maxItems":2,"items":{
+      "type":"object","required":["polarity","gate_length_m","sheet_width_m","sheet_thickness_m","sheet_count","inter_sheet_gap_m"],
+      "properties":{
+        "polarity":{"enum":["n","p"]},
+        "gate_length_m":{"type":"number","exclusiveMinimum":0},
+        "sheet_width_m":{"type":"number","exclusiveMinimum":0},
+        "sheet_thickness_m":{"type":"number","exclusiveMinimum":0},
+        "sheet_count":{"type":"integer","minimum":1},
+        "inter_sheet_gap_m":{"type":"number","minimum":0},
+        "inner_spacer_length_m":{"type":"number","minimum":0},
+        "outer_spacer_length_m":{"type":"number","minimum":0},
+        "gate_eot_m":{"type":"number","exclusiveMinimum":0},
+        "source_drain_extension_m":{"type":"number","minimum":0}
+      },
+      "additionalProperties":false
+    }},
+    "inter_tier_dielectric_thickness_m":{"type":"number","exclusiveMinimum":0},
+    "provenance":{"enum":["assumption","literature","TCAD","measurement"]}
+  },
+  "additionalProperties":false
+}
