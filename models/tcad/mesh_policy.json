@@ -1,0 +1,15 @@
+{
+  "mesh_policy_version":"0.1.0",
+  "units":"SI",
+  "status":"solver_neutral_template",
+  "refinement_regions":[
+    {"name":"channel","priority":"critical","target_element_size_m":1e-9},
+    {"name":"gate_dielectric","priority":"critical","target_element_size_m":5e-10},
+    {"name":"source_drain_junction","priority":"high","target_element_size_m":1e-9},
+    {"name":"inner_spacer","priority":"high","target_element_size_m":1e-9},
+    {"name":"inter_tier_dielectric","priority":"high","target_element_size_m":2e-9},
+    {"name":"far_field","priority":"low","target_element_size_m":5e-9}
+  ],
+  "convergence_requirements":{"minimum_mesh_levels":3,"current_change_fraction_max":0.02,"charge_change_fraction_max":0.02},
+  "warning":"Target sizes are starting values only; actual mesh convergence depends on geometry, equations and solver."
+}
