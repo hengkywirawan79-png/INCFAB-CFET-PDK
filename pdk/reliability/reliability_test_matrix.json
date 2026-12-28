@@ -1,0 +1,86 @@
+{
+  "matrix_id": "INCFAB_CFET_RELIABILITY_TEST_R01",
+  "status": "proposed_test_plan_not_qualification",
+  "tests": [
+    {
+      "id": "BTI-01",
+      "stress": "positive and negative gate bias at multiple temperatures",
+      "measurements": [
+        "Vth",
+        "IdVg",
+        "recovery"
+      ],
+      "controls": [
+        "unstressed control",
+        "stress duty cycle",
+        "time-zero baseline"
+      ]
+    },
+    {
+      "id": "HCI-01",
+      "stress": "multiple drain/gate bias combinations",
+      "measurements": [
+        "IdVg",
+        "gm",
+        "drive current"
+      ],
+      "controls": [
+        "device geometry",
+        "temperature",
+        "stress duration"
+      ]
+    },
+    {
+      "id": "TDDB-01",
+      "stress": "multiple dielectric fields and temperatures",
+      "measurements": [
+        "time_to_breakdown",
+        "leakage"
+      ],
+      "controls": [
+        "area",
+        "polarity",
+        "censoring",
+        "sample size"
+      ]
+    },
+    {
+      "id": "EM-01",
+      "stress": "multiple interconnect current densities and temperatures",
+      "measurements": [
+        "time_to_failure",
+        "resistance drift"
+      ],
+      "controls": [
+        "line geometry",
+        "via count",
+        "failure criterion"
+      ]
+    },
+    {
+      "id": "THERM-01",
+      "stress": "controlled power dissipation in N/P tiers",
+      "measurements": [
+        "tier temperature",
+        "thermal transient",
+        "electrical drift"
+      ],
+      "controls": [
+        "ambient",
+        "duty cycle",
+        "power partition"
+      ]
+    }
+  ],
+  "required_metadata": [
+    "wafer_lot",
+    "device_id",
+    "process_revision",
+    "geometry",
+    "stress_bias",
+    "temperature",
+    "time_series",
+    "failure_criterion",
+    "instrument_calibration"
+  ]
+}
