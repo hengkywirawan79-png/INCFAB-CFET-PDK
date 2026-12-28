@@ -1,0 +1,14 @@
+{
+  "batch":50,
+  "name":"CFET Research Parasitic Extraction",
+  "status":"prototype_authored_tests_not_run",
+  "outputs":[
+    "tools/parasitics/extract_rc.py",
+    "pdk/parasitics/research_rc_technology.json",
+    "tests/fixtures/batch50_rc_layout.json",
+    "tests/unit/test_batch50_parasitics.py",
+    "docs/validation/BATCH50_PARASITIC_EXTRACTION.md"
+  ],
+  "formats":["JSON","SPEF prototype"],
+  "not_claimed":["field-solver accuracy","foundry-calibrated RC","STA signoff","silicon correlation"]
+}
