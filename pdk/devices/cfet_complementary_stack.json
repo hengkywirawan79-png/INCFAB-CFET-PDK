@@ -1,0 +1,14 @@
+{
+  "device_id":"INCFAB_CFET_COMPLEMENTARY_STACK_R01",
+  "device_class":"vertically_stacked_complementary_fet",
+  "polarity":"complementary",
+  "tiers":{"n_device":"INCFAB_NFET_NANOSHEET_R01","p_device":"INCFAB_PFET_NANOSHEET_R01"},
+  "terminal_order":["D_N","S_N","G_N","B_N","D_P","S_P","G_P","B_P"],
+  "intertier_parameters":{"dielectric_thickness_m":1.0e-8,"coupling_capacitance_f":0.0},
+  "geometry_reference":"pdk/design_rules/geometry_limits.yaml",
+  "terminal_map":"pdk/symbols/cfet_terminal_map.json",
+  "shared_source_drain":"not_assumed_by_default",
+  "independent_gate_control":true,
+  "parameter_status":"conceptual_defaults_only",
+  "qualification":"research_only"
+}
