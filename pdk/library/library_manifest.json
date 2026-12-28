@@ -1,0 +1,19 @@
+{
+  "library_id":"INCFAB_CFET_RESEARCH_LIB",
+  "version":"0.1.0-research",
+  "format":"incfab_eda_neutral_json",
+  "cells":[
+    {"cell_id":"INCFAB_CFET_INV_X1_RESEARCH","definition":"pdk/cells/cfet_inverter.json","netlist_generator":"tools/pdk/generate_inverter_netlist.py"}
+  ],
+  "symbols":[
+    {"symbol_id":"INCFAB_CFET_4T_STACK","terminal_map":"pdk/symbols/cfet_terminal_map.json","generator":"tools/pdk/generate_symbol.py"}
+  ],
+  "devices":[
+    {"device_id":"INCFAB_NFET_NANOSHEET_R01","definition":"pdk/devices/nfet_nanosheet.json"},
+    {"device_id":"INCFAB_PFET_NANOSHEET_R01","definition":"pdk/devices/pfet_nanosheet.json"},
+    {"device_id":"INCFAB_CFET_COMPLEMENTARY_STACK_R01","definition":"pdk/devices/cfet_complementary_stack.json"}
+  ],
+  "supported_corners":["TT","FF","SS","FS","SF"],
+  "eda_importers":[],
+  "status":"neutral_manifest_only_no_native_eda_library"
+}
