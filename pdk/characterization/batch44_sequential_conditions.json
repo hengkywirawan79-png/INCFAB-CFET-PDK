@@ -1,0 +1,17 @@
+{
+  "schema":"incfab.characterization.conditions.v1",
+  "batch":44,
+  "status":"illustrative_research_conditions_not_process_corners",
+  "supply_v":0.8,
+  "temperature_k":300,
+  "load_f":2e-15,
+  "clock":{"period_s":2e-9,"high_time_s":1e-9,"rise_time_s":1e-11,"fall_time_s":1e-11},
+  "reset":{"polarity":"active_low","assertion":"asynchronous","release_timing":"must_be_checked_against_clock"},
+  "expected_behavior":{
+    "dlatch":"Q follows D while EN=1 and holds while EN=0",
+    "dff":"Q captures D on rising CLK edge",
+    "dffr":"RST_N=0 forces Q=0 independent of CLK; otherwise captures D on rising CLK edge",
+    "reg4":"four independent data bits captured on common rising CLK edge"
+  },
+  "limitations":["Surrogate model is not calibrated to measured CFET silicon.","No setup/hold, recovery/removal, metastability or clock-to-Q characterization is claimed.","No PVT corners, mismatch, parasitic extraction, layout, TCAD correlation or silicon validation."]
+}
