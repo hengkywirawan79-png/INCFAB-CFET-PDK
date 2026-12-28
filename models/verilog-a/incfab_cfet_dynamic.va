@@ -1,0 +1,27 @@
+// Preliminary behavioral CFET dynamic model. Not calibrated or signoff-ready.
+`include "constants.vams"
+`include "disciplines.vams"
+module incfab_cfet_dynamic(d,s,g,b);
+  inout d,s,g,b;
+  electrical d,s,g,b;
+  parameter real vth=0.30;
+  parameter real beta=1e-3;
+  parameter real slope=0.08;
+  parameter real cox=1e-15;
+  parameter real cov_gs=0.0;
+  parameter real cov_gd=0.0;
+  real u1, u2, qg, qd, qs, qb, ids;
+  analog begin
+    u1 = slope*ln(1.0+limexp((V(g,s)-vth)/slope));
+    u2 = slope*ln(1.0+limexp((V(g,d)-vth)/slope));
+    ids = 0.5*beta*(u1*u1-u2*u2);
+    qg = cox*(V(g,s)-vth) + cov_gs*V(g,s) + cov_gd*V(g,d);
+    qd = -0.5*cox*(V(g,s)-vth) - cov_gd*V(g,d);
+    qs = -0.5*cox*(V(g,s)-vth) - cov_gs*V(g,s);
+    qb = -(qg+qd+qs);
+    I(d,s) <+ ids;
+    I(g,s) <+ ddt(qg);
+    I(d,s) <+ ddt(qd);
+    I(s,b) <+ ddt(qb);
+  end
+endmodule
