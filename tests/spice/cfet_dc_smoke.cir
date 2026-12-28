@@ -1,0 +1,11 @@
+* INCFAB CFET DC smoke deck - illustrative syntax, simulator adaptation required.
+* Requires a compatible compiled Verilog-A model named incfab_cfet_dynamic.
+.param VDD=0.8
+VGS g 0 0
+VDS d 0 {VDD}
+XCFET d 0 g 0 incfab_cfet_dynamic
+.control
+dc VGS 0 0.8 0.02
+print v(d) i(VDS)
+.endc
+.end
