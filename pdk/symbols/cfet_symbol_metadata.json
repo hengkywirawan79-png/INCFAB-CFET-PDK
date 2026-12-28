@@ -1,0 +1,10 @@
+{
+  "symbol_id":"INCFAB_CFET_4T_STACK",
+  "symbol_name":"CFET_8T_RESEARCH",
+  "graphic_source":"generated_svg",
+  "terminal_map":"pdk/symbols/cfet_terminal_map.json",
+  "pin_order":["D_N","S_N","G_N","B_N","D_P","S_P","G_P","B_P"],
+  "optional_pins":["TH"],
+  "pin_electrical_types":{"D_N":"passive","S_N":"passive","G_N":"input","B_N":"passive","D_P":"passive","S_P":"passive","G_P":"input","B_P":"passive","TH":"passive"},
+  "warning":"Pin electrical types and graphical placement are generic metadata, not an EDA-vendor symbol library."
+}
