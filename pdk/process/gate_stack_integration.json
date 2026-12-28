@@ -1,0 +1,37 @@
+{
+  "module": "gate_all_around_stack_integration",
+  "status": "conceptual_module_specification",
+  "submodules": [
+    "channel_surface_preparation",
+    "interfacial_layer_formation",
+    "high_k_dielectric_deposition",
+    "work_function_layer_deposition",
+    "gate_fill",
+    "gate_recess_and_cap"
+  ],
+  "tier_controls": {
+    "N": [
+      "effective_work_function_n",
+      "gate_dielectric_equivalent_thickness",
+      "interface_trap_density"
+    ],
+    "P": [
+      "effective_work_function_p",
+      "gate_dielectric_equivalent_thickness",
+      "interface_trap_density"
+    ]
+  },
+  "critical_risks": [
+    "incomplete conformal coverage",
+    "gate voids",
+    "N/P work-function cross-coupling",
+    "dielectric damage during release"
+  ],
+  "verification": [
+    "cross_sectional_tem",
+    "c_v_characterization",
+    "gate_leakage",
+    "threshold_voltage_distribution"
+  ],
+  "warning": "Materials and deposition recipes are intentionally unspecified pending compatibility studies."
+}
