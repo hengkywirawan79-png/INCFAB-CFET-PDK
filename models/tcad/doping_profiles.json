@@ -1,0 +1,11 @@
+{
+  "profile_version":"0.1.0-research",
+  "status":"template_only",
+  "profiles":{
+    "n_channel":{"species":"donor_or_intrinsic_channel","concentration_cm3":1e15,"shape":"uniform_placeholder"},
+    "p_channel":{"species":"acceptor_or_intrinsic_channel","concentration_cm3":1e15,"shape":"uniform_placeholder"},
+    "n_source_drain":{"species":"donor","concentration_cm3":1e20,"shape":"erfc_placeholder","junction_depth_m":5e-9},
+    "p_source_drain":{"species":"acceptor","concentration_cm3":1e20,"shape":"erfc_placeholder","junction_depth_m":5e-9}
+  },
+  "warning":"Not a process implant recipe. Species, activation, clustering, diffusion and profiles require process-specific calibration."
+}
