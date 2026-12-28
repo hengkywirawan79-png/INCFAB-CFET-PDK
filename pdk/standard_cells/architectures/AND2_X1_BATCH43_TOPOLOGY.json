@@ -1,0 +1,10 @@
+{
+  "schema":"incfab.scl.cell_architecture.v1",
+  "cell_id":"AND2_X1_BATCH43",
+  "status":"research_topology",
+  "logic_function":"Y = A AND B",
+  "implementation":"NAND2 followed by inverter",
+  "subcircuit":"INCFAB_AND2",
+  "pins":{"inputs":["A","B"],"output":["Y"],"power":["VDD","VSS"]},
+  "qualification":{"simulation":"not_run","characterization":"not_done","layout":"not_generated","silicon":"not_validated"}
+}
