@@ -1,0 +1,38 @@
+{
+  "batch": 54,
+  "name": "CFET Device Sizing and Optimization Framework",
+  "status": "assets_authored_execution_pending",
+  "files": [
+    "pdk/characterization/device_sizing_study.json",
+    "tools/characterization/analyze_cell_sizing.py",
+    "tests/unit/test_batch54_device_sizing.py",
+    "tests/spice/batch54_parameter_sweep_template.cir",
+    "docs/validation/BATCH54_DEVICE_SIZING.md"
+  ],
+  "sweep_cells": [
+    "INV",
+    "NAND2",
+    "NAND3",
+    "NAND4",
+    "NOR2",
+    "NOR3",
+    "NOR4"
+  ],
+  "scale_factors": [
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "limitations": [
+    "behavioral surrogate coefficients only",
+    "no physical transistor dimensions",
+    "no calibrated timing or power",
+    "no SPICE run",
+    "no TCAD correlation",
+    "no silicon validation"
+  ]
+}
