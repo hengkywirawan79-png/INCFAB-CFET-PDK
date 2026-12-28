@@ -1,0 +1,42 @@
+{
+  "options": [
+    {
+      "id": "sequential_tier_integration",
+      "description": "Form one transistor tier, establish inter-tier isolation, then build the second tier.",
+      "advantages": [
+        "allows separate tier process optimization",
+        "potentially simpler tier-specific characterization"
+      ],
+      "risks": [
+        "upper-tier thermal exposure of lower tier",
+        "additional planarization and interface complexity",
+        "alignment accumulation"
+      ],
+      "unknowns": [
+        "maximum thermal budget",
+        "interface defect density",
+        "yield impact"
+      ]
+    },
+    {
+      "id": "monolithic_tier_integration",
+      "description": "Integrate complementary device tiers within a coordinated monolithic process sequence.",
+      "advantages": [
+        "potentially compact vertical integration",
+        "shared process modules may reduce some steps"
+      ],
+      "risks": [
+        "strong cross-tier process coupling",
+        "difficult selective processing",
+        "complex gate and junction integration"
+      ],
+      "unknowns": [
+        "selectivity window",
+        "tier-specific work-function control",
+        "manufacturing yield"
+      ]
+    }
+  ],
+  "selection": "No winner selected; evaluate with measured thermal, overlay, defect and yield data.",
+  "status": "qualitative_trade_study"
+}
