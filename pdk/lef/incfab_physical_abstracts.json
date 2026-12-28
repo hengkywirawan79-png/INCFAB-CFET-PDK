@@ -1,0 +1,41 @@
+{
+  "units": {"database_microns": 1000},
+  "layers": [
+    {"name":"M1","type":"ROUTING","direction":"HORIZONTAL","pitch":0.08,"width":0.04},
+    {"name":"M2","type":"ROUTING","direction":"VERTICAL","pitch":0.08,"width":0.04},
+    {"name":"V1","type":"CUT"}
+  ],
+  "vias": [
+    {"name":"VIA12","shapes":[
+      {"layer":"M1","rect":[-0.02,-0.02,0.02,0.02]},
+      {"layer":"V1","rect":[-0.01,-0.01,0.01,0.01]},
+      {"layer":"M2","rect":[-0.02,-0.02,0.02,0.02]}
+    ]}
+  ],
+  "sites": [
+    {"name":"INCFAB_CORE_SITE","class":"CORE","symmetry":"X Y","width":0.08,"height":0.24}
+  ],
+  "macros": [
+    {
+      "name":"INV_X1","class":"CORE","width":0.24,"height":0.24,"site":"INCFAB_CORE_SITE",
+      "pins":[
+        {"name":"A","direction":"INPUT","use":"SIGNAL","shapes":[{"layer":"M2","rect":[0.02,0.08,0.06,0.16]}]},
+        {"name":"Y","direction":"OUTPUT","use":"SIGNAL","shapes":[{"layer":"M2","rect":[0.18,0.08,0.22,0.16]}]},
+        {"name":"VDD","direction":"INOUT","use":"POWER","shapes":[{"layer":"M1","rect":[0.04,0.20,0.20,0.23]}]},
+        {"name":"VSS","direction":"INOUT","use":"GROUND","shapes":[{"layer":"M1","rect":[0.04,0.01,0.20,0.04]}]}
+      ],
+      "obstructions":[{"layer":"M1","rect":[0.08,0.06,0.16,0.18]}]
+    },
+    {
+      "name":"NAND2_X1","class":"CORE","width":0.32,"height":0.24,"site":"INCFAB_CORE_SITE",
+      "pins":[
+        {"name":"A","direction":"INPUT","shapes":[{"layer":"M2","rect":[0.02,0.08,0.06,0.16]}]},
+        {"name":"B","direction":"INPUT","shapes":[{"layer":"M2","rect":[0.10,0.08,0.14,0.16]}]},
+        {"name":"Y","direction":"OUTPUT","shapes":[{"layer":"M2","rect":[0.26,0.08,0.30,0.16]}]},
+        {"name":"VDD","direction":"INOUT","use":"POWER","shapes":[{"layer":"M1","rect":[0.04,0.20,0.28,0.23]}]},
+        {"name":"VSS","direction":"INOUT","use":"GROUND","shapes":[{"layer":"M1","rect":[0.04,0.01,0.28,0.04]}]}
+      ],
+      "obstructions":[{"layer":"M1","rect":[0.16,0.06,0.24,0.18]}]
+    }
+  ]
+}
