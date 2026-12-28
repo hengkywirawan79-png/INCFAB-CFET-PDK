@@ -1,0 +1,12 @@
+{
+  "schema": "incfab.characterization.conditions.v1",
+  "cell": "INV_X1_BATCH41",
+  "status": "illustrative_research_test_conditions_not_process_corner_data",
+  "supplies": {"vdd_v": 0.8, "vss_v": 0.0},
+  "temperature_k": 300.0,
+  "dc_sweep": {"input_start_v": 0.0, "input_stop_v": 0.8, "input_step_v": 0.005},
+  "transient": {"input_low_v": 0.0, "input_high_v": 0.8, "rise_time_s": 1e-11, "fall_time_s": 1e-11, "period_s": 1e-9, "stop_time_s": 3e-9, "max_step_s": 1e-12},
+  "load": {"capacitance_f": 2e-15},
+  "model_parameters": {"VTHN":0.30,"VTHP":0.30,"BETAN":0.001,"BETAP":0.001,"SLOPEN":0.08,"SLOPEP":0.08,"CGN":1e-15,"CGP":1e-15,"CNP":0.0},
+  "limitations": ["Parameters are illustrative placeholders, not extracted or measured values.","No process, voltage, temperature, mismatch, aging, or parasitic corner is qualified.","The existing SPICE behavioral surrogate is not a calibrated CFET compact model."]
+}
