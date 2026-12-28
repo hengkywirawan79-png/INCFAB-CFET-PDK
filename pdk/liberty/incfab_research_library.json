@@ -1,0 +1,53 @@
+{
+  "library": {
+    "name": "INCFAB_CFET_RESEARCH",
+    "technology": "cmos",
+    "delay_model": "table_lookup",
+    "time_unit": "1ns",
+    "voltage_unit": "1V",
+    "current_unit": "1mA",
+    "pulling_resistance_unit": "1kohm",
+    "capacitive_load_unit": [1, "pf"],
+    "nom_voltage": 0.8,
+    "nom_temperature": 25,
+    "operating_conditions": {
+      "name": "INCFAB_TYP_0P8V_25C",
+      "process": 1.0,
+      "voltage": 0.8,
+      "temperature": 25
+    },
+    "slew_axis": [0.01, 0.05, 0.1, 0.2, 0.5]
+  },
+  "cells": [
+    {
+      "name": "INV_X1",
+      "area": 1.0,
+      "pins": [
+        {"name": "A", "direction": "input", "capacitance": 0.0},
+        {"name": "Y", "direction": "output", "function": "!A"}
+      ],
+      "timing": [
+        {"related_pin": "A", "timing_type": "combinational", "timing_sense": "negative_unate"}
+      ]
+    },
+    {
+      "name": "NAND2_X1",
+      "area": 2.0,
+      "pins": [
+        {"name": "A", "direction": "input", "capacitance": 0.0},
+        {"name": "B", "direction": "input", "capacitance": 0.0},
+        {"name": "Y", "direction": "output", "function": "!(A * B)"}
+      ]
+    },
+    {
+      "name": "DFF_X1",
+      "area": 8.0,
+      "pins": [
+        {"name": "D", "direction": "input", "capacitance": 0.0},
+        {"name": "CLK", "direction": "input", "clock": true, "capacitance": 0.0},
+        {"name": "Q", "direction": "output", "function": "IQ"}
+      ],
+      "ff": {"next_state": "IQ", "clocked_on": "CLK"}
+    }
+  ]
+}
