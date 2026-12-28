@@ -1,0 +1,93 @@
+{
+  "schema": "incfab.device_sizing_study.v1",
+  "status": "illustrative_surrogate_sweep_not_physical_sizing",
+  "reference_model": "INCFAB_CFET_RESEARCH",
+  "supply_v": 0.8,
+  "temperature_k": 300,
+  "thresholds": {
+    "vthn_v": 0.3,
+    "abs_vthp_v": 0.3
+  },
+  "baseline": {
+    "betan": 0.001,
+    "betap": 0.001,
+    "cgn_f": 1e-15,
+    "cgp_f": 1e-15
+  },
+  "scale_factors": [
+    0.5,
+    0.75,
+    1,
+    1.5,
+    2,
+    3,
+    4
+  ],
+  "target_inverter_trip_fraction": 0.5,
+  "output_load_f": 2e-15,
+  "cells": [
+    {
+      "name": "INV",
+      "n_series": 1,
+      "n_parallel": 1,
+      "p_series": 1,
+      "p_parallel": 1,
+      "inputs": 1
+    },
+    {
+      "name": "NAND2",
+      "n_series": 2,
+      "n_parallel": 1,
+      "p_series": 1,
+      "p_parallel": 2,
+      "inputs": 2
+    },
+    {
+      "name": "NAND3",
+      "n_series": 3,
+      "n_parallel": 1,
+      "p_series": 1,
+      "p_parallel": 3,
+      "inputs": 3
+    },
+    {
+      "name": "NAND4",
+      "n_series": 4,
+      "n_parallel": 1,
+      "p_series": 1,
+      "p_parallel": 4,
+      "inputs": 4
+    },
+    {
+      "name": "NOR2",
+      "n_series": 1,
+      "n_parallel": 2,
+      "p_series": 2,
+      "p_parallel": 1,
+      "inputs": 2
+    },
+    {
+      "name": "NOR3",
+      "n_series": 1,
+      "n_parallel": 3,
+      "p_series": 3,
+      "p_parallel": 1,
+      "inputs": 3
+    },
+    {
+      "name": "NOR4",
+      "n_series": 1,
+      "n_parallel": 4,
+      "p_series": 4,
+      "p_parallel": 1,
+      "inputs": 4
+    }
+  ],
+  "assumptions": [
+    "BETAN and BETAP are coefficients in an uncalibrated behavioral surrogate, not physical widths.",
+    "Series effective beta is approximated as single-device beta divided by series count.",
+    "Parallel effective beta is approximated as single-device beta multiplied by parallel count.",
+    "Gate capacitance scales linearly with the selected coefficient scale; this is only a bookkeeping assumption.",
+    "The normalized load-over-beta quantity is not delay in seconds and must not be used for timing signoff."
+  ]
+}
