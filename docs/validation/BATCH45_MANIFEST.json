@@ -1,0 +1,18 @@
+{
+  "batch":45,
+  "title":"Sequential timing characterization infrastructure",
+  "branch":"batch-45-sequential-timing-characterization",
+  "status":"measurement_assets_authored_not_run",
+  "deliverables":[
+    "pdk/characterization/batch45_sequential_timing_conditions.json",
+    "tests/spice/cfet_dffr_clock_to_q.cir",
+    "tests/spice/cfet_dffr_setup_sweep.cir",
+    "tests/spice/cfet_dffr_hold_sweep.cir",
+    "tests/spice/cfet_dffr_recovery_removal.cir",
+    "tools/characterization/analyze_sequential_timing.py",
+    "tests/unit/test_batch45_timing_assets.py",
+    "docs/validation/BATCH45_SEQUENTIAL_TIMING.md"
+  ],
+  "gates":{"python_tests":"not_run","ngspice_decks":"not_run","timing_extraction":"not_run","setup_hold_boundary":"not_established","recovery_removal":"not_established","production_liberty":"not_authorized","silicon_validation":"not_performed","foundry_qualification":"not_performed"},
+  "limitations":["Surrogate timing is exploratory only.","No validated metastability or storage physics.","No production timing constraints."]
+}
