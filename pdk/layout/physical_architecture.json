@@ -1,0 +1,12 @@
+{
+ "architecture_id":"INCFAB_CFET_LAYOUT_R01",
+ "status":"conceptual_2d_projection_not_process_qualified",
+ "tiers":{"N":{"logical_layer":"ACTIVE_N","z_order":0},"P":{"logical_layer":"ACTIVE_P","z_order":2}},
+ "gate_control":{"N":"independent_gate_net_G_N","P":"independent_gate_net_G_P"},
+ "source_drain_options":["separate_tier_contacts","shared_epitaxy_concept"],
+ "default_source_drain_mode":"separate_tier_contacts",
+ "intertier":{"logical_layer":"INTERTIER_DIELECTRIC","z_order":1,"minimum_thickness_nm":null},
+ "routing":{"local_metal":"M1","upper_metal":"M2","via":"VIA"},
+ "physical_access":{"gate_contacts":"explicit_per_tier","source_drain_contacts":"explicit_per_tier"},
+ "warning":"2D rectangles are projections only; z coordinates, conformal surfaces, process sequence, overlay budget and manufacturable pin access are not resolved."
+}
