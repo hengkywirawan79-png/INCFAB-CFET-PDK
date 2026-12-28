@@ -1,0 +1,8 @@
+{
+  "nets":[
+    {"name":"VDD","terminals":["INV/VDD","PDEV/S"]},
+    {"name":"VSS","terminals":["INV/VSS","NDEV/S"]},
+    {"name":"IN","terminals":["INV/A","NDEV/G","PDEV/G"]},
+    {"name":"OUT","terminals":["INV/Y","NDEV/D","PDEV/D"]}
+  ]
+}
