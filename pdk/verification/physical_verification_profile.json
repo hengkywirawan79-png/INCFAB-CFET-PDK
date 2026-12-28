@@ -1,0 +1,21 @@
+{
+  "profile_id": "INCFAB_PV_CONCEPT_R01",
+  "status": "illustrative_research_profile_not_foundry_drc",
+  "units": "nm",
+  "limits": {
+    "np_overlay_max_nm": 3,
+    "contact_enclosure_min_nm": 1,
+    "via_enclosure_min_nm": 1,
+    "intertier_clearance_min_nm": 8,
+    "metal_min_width_nm": 5
+  },
+  "checks": [
+    "tier_overlay",
+    "contact_enclosure",
+    "via_enclosure",
+    "intertier_clearance",
+    "explicit_connectivity",
+    "gds_record_framing"
+  ],
+  "note": "All limits are software test inputs only; replace with process-qualified rules before use."
+}
