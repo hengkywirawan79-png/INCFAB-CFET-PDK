@@ -1,0 +1,18 @@
+{
+  "batch":51,
+  "name":"OpenROAD Integration Scaffold",
+  "status":"integration_assets_authored_tests_not_run",
+  "outputs":[
+    "pdk/openroad/incfab/config.mk",
+    "pdk/openroad/incfab/README.md",
+    "examples/openroad/inverter/config.mk",
+    "examples/openroad/inverter/src/incfab_inverter.v",
+    "examples/openroad/inverter/constraint.sdc",
+    "tools/openroad/prepare_platform.py",
+    "tools/openroad/run_orfs.sh",
+    "tests/unit/test_batch51_openroad_assets.py",
+    "docs/validation/BATCH51_OPENROAD_INTEGRATION.md"
+  ],
+  "place_route_enabled":false,
+  "not_claimed":["successful synthesis","placement","routing","STA","GDS export","foundry signoff"]
+}
