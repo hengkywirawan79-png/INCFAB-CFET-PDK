@@ -1,0 +1,18 @@
+{
+  "batch": 46,
+  "name": "INCFAB CFET Liberty Timing Library Generator",
+  "status": "generator_and_structural_example_authored_tests_not_run",
+  "outputs": [
+    "tools/liberty/generate_liberty.py",
+    "pdk/liberty/incfab_research_library.json",
+    "tests/unit/test_batch46_liberty_generator.py",
+    "docs/validation/BATCH46_LIBERTY_GENERATOR.md"
+  ],
+  "not_claimed": [
+    "validated Liberty syntax",
+    "measured timing tables",
+    "characterized power or leakage",
+    "foundry qualification",
+    "silicon validation"
+  ]
+}
