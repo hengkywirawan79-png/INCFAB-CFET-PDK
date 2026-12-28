@@ -1,0 +1,41 @@
+{
+  "policy_id": "INCFAB_SCL_SIZING_R01",
+  "status": "relative_sizing_policy_not_calibrated",
+  "reference": "X1 reference device sizing to be established after compact-model calibration",
+  "strengths": {
+    "X1": {
+      "n_width_factor": 1,
+      "p_width_factor": 1
+    },
+    "X2": {
+      "n_width_factor": 2,
+      "p_width_factor": 2
+    },
+    "X4": {
+      "n_width_factor": 4,
+      "p_width_factor": 4
+    },
+    "X8": {
+      "n_width_factor": 8,
+      "p_width_factor": 8
+    },
+    "X16": {
+      "n_width_factor": 16,
+      "p_width_factor": 16
+    }
+  },
+  "important_caveats": [
+    "Factors are normalized design targets, not literal CFET width dimensions or guaranteed drive-current multipliers.",
+    "For series stacks, optimize individual device widths to compensate stack resistance; do not assume linear scaling.",
+    "For parallel pull-up/pull-down networks, verify worst-case input vector and pin-dependent delay.",
+    "CFET geometry may constrain N/P tier sizing independently; use separate tier parameters where the device architecture permits.",
+    "Re-characterize every drive variant for timing, input capacitance, leakage, internal power and area."
+  ],
+  "optimization_objectives": [
+    "meet output load and slew target",
+    "balance rise and fall delay",
+    "minimize input capacitance subject to timing",
+    "minimize leakage and internal power",
+    "satisfy layout and routing constraints"
+  ]
+}
