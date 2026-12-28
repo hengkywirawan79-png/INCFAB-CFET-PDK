@@ -1,0 +1,33 @@
+{
+  "module": "intertier_dielectric_deposition_and_planarization",
+  "status": "conceptual_module_specification",
+  "functions": [
+    "electrical_isolation",
+    "mechanical_support",
+    "thermal_path_definition",
+    "planarization_base"
+  ],
+  "controls": [
+    "thickness_uniformity",
+    "dielectric_constant",
+    "breakdown_field",
+    "interface_trap_density",
+    "void_fraction",
+    "surface_planarity"
+  ],
+  "risks": [
+    "pinholes_or_voids",
+    "cracking_or_delamination",
+    "parasitic_intertier_capacitance",
+    "thermal_impedance",
+    "surface_topography_transfer"
+  ],
+  "verification": [
+    "cross_sectional_imaging",
+    "leakage_and_breakdown",
+    "wafer_bow",
+    "surface_roughness",
+    "thermal_measurement"
+  ],
+  "warning": "No dielectric material or thickness is qualified by this file."
+}
