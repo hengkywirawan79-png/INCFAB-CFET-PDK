@@ -1,0 +1,41 @@
+{
+  "registry_id": "INCFAB_DEVICE_REGISTRY_R01",
+  "status": "logical_registry",
+  "devices": [
+    {
+      "id": "INCFAB_NS_NFET_R01",
+      "config": "pdk/devices/nfet_nanosheet.json",
+      "polarity": "n",
+      "tiers": [
+        "N"
+      ]
+    },
+    {
+      "id": "INCFAB_NS_PFET_R01",
+      "config": "pdk/devices/pfet_nanosheet.json",
+      "polarity": "p",
+      "tiers": [
+        "P"
+      ]
+    },
+    {
+      "id": "INCFAB_CFET_STACK_R01",
+      "config": "pdk/devices/cfet_complementary_stack.json",
+      "polarity": "complementary",
+      "tiers": [
+        "N",
+        "P"
+      ]
+    }
+  ],
+  "model_backends": [
+    {
+      "id": "python_analytical",
+      "status": "preliminary"
+    },
+    {
+      "id": "verilog_a",
+      "status": "preliminary_uncompiled"
+    }
+  ]
+}
