@@ -1,0 +1,32 @@
+{
+  "project": "INCFAB-CFET-PDK",
+  "release": "0.1.0-research-candidate",
+  "release_type": "research_software_package",
+  "status": "candidate_packaging_definition",
+  "release_scope": [
+    "analytical device models",
+    "preliminary model interfaces",
+    "conceptual CFET geometry and layout utilities",
+    "process integration architecture",
+    "characterization and reliability research tools",
+    "configuration validators and regression scaffolding"
+  ],
+  "known_limitations": [
+    "not foundry-qualified",
+    "not mask-ready",
+    "not calibrated to silicon",
+    "Verilog-A not simulator-verified",
+    "SPICE decks are simulator-dependent templates",
+    "process corners and dimensions include illustrative assumptions",
+    "test execution must be independently performed and recorded"
+  ],
+  "required_external_evidence": [
+    "pinned Python environment and test logs",
+    "named simulator version and SPICE results",
+    "Verilog-A compile logs",
+    "TCAD calibration data",
+    "measured silicon datasets",
+    "foundry design-rule and process qualification"
+  ],
+  "license": "not_selected_by_repository_owner"
+}
