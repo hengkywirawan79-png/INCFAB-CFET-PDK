@@ -1,0 +1,29 @@
+{
+  "schema": "incfab.cfet_extraction_protocol.v1",
+  "status": "research_protocol_not_measurement_data",
+  "tiers": {
+    "N": {"transfer_gate": "VGN", "drain": "VDN", "source": "VSN", "current": "IDN_A"},
+    "P": {"transfer_gate": "VGP", "drain": "VDP", "source": "VSP", "current": "IDP_A"}
+  },
+  "required_sweeps": [
+    "N-tier transfer curves at multiple drain biases",
+    "N-tier output curves at multiple gate biases",
+    "P-tier transfer curves at multiple drain biases",
+    "P-tier output curves at multiple gate biases",
+    "independent N/P gate bias matrix for inter-tier coupling",
+    "temperature sweeps at documented bias points",
+    "terminal capacitance matrix versus bias"
+  ],
+  "measurement_controls": [
+    "record geometry and process revision for every device",
+    "record TCAD solver or instrument configuration",
+    "record convergence status and uncertainty",
+    "retain raw data and immutable source identifiers",
+    "reserve separate devices or runs for held-out validation"
+  ],
+  "prohibited_claims": [
+    "Do not label generated or illustrative values as measured or TCAD data",
+    "Do not report model calibration without fitting supplied data",
+    "Do not claim foundry qualification from this research workflow"
+  ]
+}
