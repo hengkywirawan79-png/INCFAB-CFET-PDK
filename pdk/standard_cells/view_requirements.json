@@ -1,0 +1,54 @@
+{
+  "view_matrix_id": "INCFAB_SCL_VIEWS_R01",
+  "status": "release_requirements",
+  "views": [
+    {
+      "name": "functional_verilog",
+      "artifact": "*.v",
+      "purpose": "Boolean behavior",
+      "acceptance": "truth-table and sequential behavior tests"
+    },
+    {
+      "name": "transistor_netlist",
+      "artifact": "*.sp or *.cdl",
+      "purpose": "device-level connectivity",
+      "acceptance": "netlist parses and topology matches schematic"
+    },
+    {
+      "name": "liberty",
+      "artifact": "*.lib",
+      "purpose": "timing, power, input capacitance, constraints",
+      "acceptance": "characterized tables with units, conditions and provenance"
+    },
+    {
+      "name": "lef",
+      "artifact": "*.lef",
+      "purpose": "physical abstract, pins, obstructions, site",
+      "acceptance": "valid geometry and pin-access review"
+    },
+    {
+      "name": "gdsii",
+      "artifact": "*.gds",
+      "purpose": "layout geometry",
+      "acceptance": "stream parsing plus DRC/LVS evidence"
+    },
+    {
+      "name": "schematic",
+      "artifact": "source schematic or netlist",
+      "purpose": "circuit intent",
+      "acceptance": "reviewed transistor topology"
+    },
+    {
+      "name": "characterization",
+      "artifact": "CSV/JSON plus logs",
+      "purpose": "delay, slew, power, leakage, capacitance",
+      "acceptance": "raw data and reproducible extraction"
+    },
+    {
+      "name": "verification",
+      "artifact": "reports/logs",
+      "purpose": "functional and physical signoff evidence",
+      "acceptance": "tool versions, deck hashes and outcomes"
+    }
+  ]
+}
