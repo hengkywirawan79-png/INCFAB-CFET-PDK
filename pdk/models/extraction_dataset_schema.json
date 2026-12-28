@@ -1,0 +1,43 @@
+{
+  "schema": "incfab.compact_model_extraction_dataset.v1",
+  "status": "schema_only_no_measurements_supplied",
+  "required_columns": [
+    "VDN",
+    "VSN",
+    "VGN",
+    "VBN",
+    "VDP",
+    "VSP",
+    "VGP",
+    "VBP",
+    "IDN_A",
+    "IDP_A",
+    "temperature_K"
+  ],
+  "units": {
+    "voltages": "V",
+    "currents": "A",
+    "temperature": "K"
+  },
+  "recommended_sweeps": [
+    "N-tier output curves over VGS and VDS",
+    "N-tier transfer curves over VGS at multiple VDS",
+    "P-tier output curves over VSG and VSD",
+    "P-tier transfer curves over VSG at multiple VSD",
+    "gate leakage and terminal capacitance matrix",
+    "inter-tier coupling versus independent gate bias",
+    "temperature sweeps",
+    "multi-terminal source/drain bias sweeps"
+  ],
+  "provenance_required": [
+    "device_id",
+    "wafer_or_simulation_run_id",
+    "geometry_revision",
+    "process_revision",
+    "measurement_or_tcad_tool",
+    "temperature_K",
+    "instrument_or_solver_settings",
+    "uncertainty"
+  ],
+  "note": "Do not populate with synthetic values and label them measured or TCAD-extracted."
+}
