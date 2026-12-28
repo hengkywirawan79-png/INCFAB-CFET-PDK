@@ -1,0 +1,23 @@
+// INCFAB preliminary stacked CFET Verilog-A interface.
+// Behavioral research stub only. Not a calibrated compact model.
+`include "constants.vams"
+`include "disciplines.vams"
+module incfab_cfet_stack(dn, sn, gn, dp, sp, gp);
+  inout dn, sn, gn, dp, sp, gp;
+  electrical dn, sn, gn, dp, sp, gp;
+  parameter real vthn = 0.3;
+  parameter real vthp = 0.3;
+  parameter real betan = 1e-3;
+  parameter real betap = 1e-3;
+  parameter real k_np = 0.0;
+  parameter real k_pn = 0.0;
+  real von, vop, idn, idp;
+  analog begin
+    von = V(gn,sn) - vthn + k_np*V(gp,sp);
+    vop = -V(gp,sp) - vthp + k_pn*V(gn,sn);
+    idn = 0.5*betan*pow(max(von,0.0),2);
+    idp = 0.5*betap*pow(max(vop,0.0),2);
+    I(dn,sn) <+ idn;
+    I(dp,sp) <+ -idp;
+  end
+endmodule
