@@ -1,0 +1,18 @@
+# INCFAB-CFET conceptual layout rule set
+# All dimensions are placeholders in nanometres until process calibration.
+units: nm
+status: research_placeholder
+rules:
+  min_sheet_width: 4.0
+  min_sheet_spacing: 4.0
+  min_gate_length: 10.0
+  min_gate_pitch: 24.0
+  min_contact_width: 5.0
+  min_contact_spacing: 8.0
+  min_via_width: 4.0
+  min_via_spacing: 6.0
+  min_sd_to_gate: 5.0
+  min_gate_to_contact: 4.0
+  min_intertier_dielectric: 3.0
+  max_np_overlay: 2.0
+  min_active_enclosure: 2.0
