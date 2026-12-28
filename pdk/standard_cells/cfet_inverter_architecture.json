@@ -1,0 +1,50 @@
+{
+  "cell_id": "INV_X1",
+  "source_reference": "pdk/cells/cfet_inverter.json",
+  "status": "logical_schematic_reference_only",
+  "logical_pins": {
+    "inputs": [
+      "A"
+    ],
+    "outputs": [
+      "Y"
+    ],
+    "power": [
+      "VDD",
+      "VSS"
+    ]
+  },
+  "transistor_intent": [
+    {
+      "instance": "MN0",
+      "device": "N-tier nanosheet FET",
+      "gate": "A",
+      "drain": "Y",
+      "source": "VSS",
+      "body": "B_N"
+    },
+    {
+      "instance": "MP0",
+      "device": "P-tier nanosheet FET",
+      "gate": "A",
+      "drain": "Y",
+      "source": "VDD",
+      "body": "B_P"
+    }
+  ],
+  "required_checks": [
+    "confirm actual device terminal orientation",
+    "confirm N/P gate access and routing",
+    "confirm source/drain contact implementation",
+    "confirm well/body or bodyless device assumptions",
+    "extract parasitics",
+    "characterize delay and power"
+  ],
+  "not_claimed": [
+    "layout_qualified",
+    "timing_characterized",
+    "DRC_passed",
+    "LVS_passed",
+    "silicon_validated"
+  ]
+}
