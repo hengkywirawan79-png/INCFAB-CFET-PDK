@@ -1,0 +1,15 @@
+{
+  "n_bbox": [
+    0,
+    0,
+    40,
+    20
+  ],
+  "p_bbox": [
+    1,
+    0,
+    41,
+    20
+  ],
+  "description": "synthetic 2-D test fixture; not device geometry"
+}
