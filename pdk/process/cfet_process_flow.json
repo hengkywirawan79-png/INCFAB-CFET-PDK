@@ -1,0 +1,158 @@
+{
+  "flow_id": "INCFAB_CFET_PROCESS_R01",
+  "status": "conceptual_integration_sequence_not_fabrication_recipe",
+  "units": "nm",
+  "branches": {
+    "integration_options": [
+      "sequential_tier_integration",
+      "monolithic_tier_integration"
+    ],
+    "default": "sequential_tier_integration"
+  },
+  "steps": [
+    {
+      "id": "P001",
+      "module": "substrate_and_well_preparation",
+      "depends_on": [],
+      "critical_controls": [
+        "substrate_orientation",
+        "well_profile",
+        "surface_cleanliness"
+      ]
+    },
+    {
+      "id": "P010",
+      "module": "lower_nanosheet_stack_formation",
+      "depends_on": [
+        "P001"
+      ],
+      "critical_controls": [
+        "sheet_thickness",
+        "sheet_pitch",
+        "stack_uniformity"
+      ]
+    },
+    {
+      "id": "P020",
+      "module": "lower_tier_patterning_and_isolation",
+      "depends_on": [
+        "P010"
+      ],
+      "critical_controls": [
+        "critical_dimension",
+        "line_edge_roughness",
+        "isolation_integrity"
+      ]
+    },
+    {
+      "id": "P030",
+      "module": "lower_tier_inner_outer_spacers",
+      "depends_on": [
+        "P020"
+      ],
+      "critical_controls": [
+        "spacer_thickness",
+        "recess_depth",
+        "void_control"
+      ]
+    },
+    {
+      "id": "P040",
+      "module": "lower_tier_source_drain_epitaxy",
+      "depends_on": [
+        "P030"
+      ],
+      "critical_controls": [
+        "selective_growth",
+        "doping_profile",
+        "defect_density"
+      ]
+    },
+    {
+      "id": "P050",
+      "module": "lower_tier_release_and_gate_stack",
+      "depends_on": [
+        "P040"
+      ],
+      "critical_controls": [
+        "sheet_release",
+        "gate_dielectric_integrity",
+        "work_function_uniformity"
+      ]
+    },
+    {
+      "id": "P060",
+      "module": "intertier_dielectric_and_planarization",
+      "depends_on": [
+        "P050"
+      ],
+      "critical_controls": [
+        "dielectric_thickness",
+        "planarity",
+        "interface_defects"
+      ]
+    },
+    {
+      "id": "P070",
+      "module": "upper_tier_nanosheet_stack_and_patterning",
+      "depends_on": [
+        "P060"
+      ],
+      "critical_controls": [
+        "overlay",
+        "thermal_budget",
+        "sheet_integrity"
+      ]
+    },
+    {
+      "id": "P080",
+      "module": "upper_tier_spacers_and_source_drain",
+      "depends_on": [
+        "P070"
+      ],
+      "critical_controls": [
+        "selective_epitaxy",
+        "junction_profile",
+        "tier_isolation"
+      ]
+    },
+    {
+      "id": "P090",
+      "module": "upper_tier_release_and_gate_stack",
+      "depends_on": [
+        "P080"
+      ],
+      "critical_controls": [
+        "release_selectivity",
+        "gate_fill",
+        "work_function"
+      ]
+    },
+    {
+      "id": "P100",
+      "module": "contacts_local_interconnect_and_metal",
+      "depends_on": [
+        "P090"
+      ],
+      "critical_controls": [
+        "contact_resistance",
+        "via_alignment",
+        "electromigration"
+      ]
+    },
+    {
+      "id": "P110",
+      "module": "wafer_level_test_and_reliability_screen",
+      "depends_on": [
+        "P100"
+      ],
+      "critical_controls": [
+        "leakage",
+        "drive_current",
+        "breakdown",
+        "thermal_reliability"
+      ]
+    }
+  ],
+  "warning": "Ordering is a research planning graph, not a validated recipe. Actual sequencing, materials, temperatures, cleans, etches, deposition methods and thermal limits require process development."
+}
